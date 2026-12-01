@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 628fb65a2bd3aa7ed434cde26a55077d176f67f6
+source-git-commit: e132d1a8d365295c887520dfd1243773dcf61263
 workflow-type: tm+mt
-source-wordcount: '1334'
-ht-degree: 3%
+source-wordcount: '1397'
+ht-degree: 2%
 ---
 # Exibir o painel de Insights de uma organização
 
@@ -71,6 +71,10 @@ Essa tabela lista cada execução de cenário de falha ou aviso em sua organiza�
 Este gráfico permite exibir o número de operações usadas em sua organização. Você pode selecionar equipes ou cenários específicos e exibir operações na última semana, mês ou ano.
 * **Principais cenários por operações**
 Este gráfico permite exibir quais cenários estão usando mais operações. Você pode selecionar equipes específicas ou exibir dados do último dia, semana ou mês.
+* **Operações por Conector**
+Este gráfico de rosca mostra quais conectores executam a maioria das operações de sua organização no período selecionado. Os oito principais conectores são listados individualmente, e o restante é agrupado como **Outros**.
+
+  Para ver os detalhes de um conector, passe o mouse sobre a seção do gráfico. Uma janela mostra o nome do conector, o número de operações e sua participação no total de operações.
 
 <!--
 
