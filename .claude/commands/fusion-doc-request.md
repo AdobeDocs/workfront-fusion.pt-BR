@@ -1,13 +1,15 @@
 ---
 name: fusion-doc-request
 description: Lidar com uma solicitação de documentação do Fusion do #fusion-documentation Slack template - update the relevant Fusion docs article(s) in this repo, then create a matching task in the Product Documentation Workfront project with the feature description and a formatted release note filled in on the custom form. Use when the user shares a Slack documentation-request thread/message for a Fusion feature, or says something like "please update and create a task" for one.
-source-git-commit: 17a2d521197e676e41b4b899f7be142430a18c2f
+source-git-commit: e1f947788b59c7bc668bb5f751b8726ed2fd3177
 workflow-type: tm+mt
-source-wordcount: '1704'
+source-wordcount: '1927'
 ht-degree: 0%
 ---
 
 # Solicitação de documentação do Fusion
+
+Este é um comando (`.claude/commands/fusion-doc-request.md`), não uma habilidade. Quando o usuário apontar para ele, leia este arquivo e siga-o diretamente.
 
 Lida com a &quot;Nova solicitação de documentação do padrão {person}&quot; recorrente postada no canal do Slack `#fusion-documentation`: leia a solicitação, atualize os documentos e crie uma tarefa de rastreamento no mesmo formulário personalizado do Workfront usado para cada solicitação anterior desse tipo.
 
@@ -31,6 +33,8 @@ O modelo de solicitação tem estes campos - extraia cada um:
 
 Se a solicitação for vinculada a uma página wiki Confluence com a especificação completa, busque (`get_wiki_content`) antes de gravar a documentação. Não dependa apenas do resumo do Slack para obter detalhes técnicos (nomes exatos de campo, etapas, rótulos de interface do usuário), extraia-os da especificação do wiki quando um estiver vinculado.
 
+Se a solicitação indicar que o recurso funciona da mesma forma que outros recursos existentes ou que deve ser documentado dessa forma (por exemplo, &quot;igual à conexão da API do aplicativo para Azure DevOps e SharePoint&quot;), leia esses artigos semelhantes na ramificação e modele a nova documentação sobre eles. Não vá para o wiki para isso; o conector do wiki pode estar indisponível (401).
+
 Se, em vez disso, a solicitação for vinculada a uma fonte secundária de não Confluência (por exemplo, uma publicação da Experience League Community, um artigo de suporte, um resumo gerado por IA) em vez de uma especificação autoritativa, você poderá usá-la para preencher detalhes técnicos que o texto do Slack não contiver, mas tratá-la como menos confiável do que a própria solicitação do Slack. Quando estiver em conflito com ou for adicionado ao texto do Slack (um nome diferente para o mesmo botão/campo, um detalhe não mencionado no Slack), não escolha silenciosamente um - escreva o documento usando o texto da solicitação do Slack como fonte principal e sinalize a discrepância em linha com um comentário do HTML (por exemplo, `<!-- BECKY CHECK ME: Slack calls this "Activate," but the linked community post calls it "Reactivate" - confirm against the live UI. -->`) de acordo com as orientações da Etapa 3.
 
 ## Etapa 2: criar uma ramificação para a solicitação
@@ -41,9 +45,9 @@ Se o usuário já tiver criado e nomeado a ramificação, use-a em vez de criar 
 
 Nomeie a ramificação `becky-{short-kebab-case-description}`, derivada do **Título do Recurso** - a primeira palavra deve ser `becky`, correspondendo à convenção de ramificação existente do repositório (por exemplo, `becky-webhook-update`, `becky-storage-beta-sos`). Mantenha-o curto - algumas palavras, não o título completo textual.
 
-Se a árvore de trabalho não estiver limpa (alterações não confirmadas de trabalho não relacionado), pare e informe ao usuário em vez de ramificar-se sobre ela.
+Se a árvore de trabalho não estiver limpa (alterações não confirmadas de trabalho não relacionado), pare e informe ao usuário em vez de ramificar-se sobre ela. No Windows, as diferenças de fim de linha podem fazer com que quase todos os arquivos apareçam modificados em `git status`. Verifique se há alterações reais com `git diff --ignore-cr-at-eol --stat` antes de decidir que a árvore não está limpa e não trate o ruído de final de linha como trabalho não relacionado.
 
-Essa habilidade cria e confirma a ramificação, mas não a envia nem abre uma solicitação de pull; deixe isso para o usuário, a menos que ele solicite a você separadamente.
+Essa habilidade nunca confirma, envia ou abre uma solicitação de pull. O usuário analisa as alterações e faz tudo isso sozinho.
 
 ## Etapa 3: atualizar a documentação
 
@@ -55,7 +59,9 @@ Encontre os artigos relevantes existentes neste repositório (grep para nomes de
   - O arquivo de navegação mestre da área do produto (por exemplo, `help/workfront-fusion/TOC.md`). Ele é o que realmente direciona a árvore de navegação publicada.
   - Qualquer subíndice do conteúdo interno/página de aterrissagem que também vincule a artigos desse tipo (por exemplo, `apps-and-modules-toc.md` para uma nova página de módulos do conector).
     Verifique explicitamente e confirme se a nova entrada está na mesma lista, no mesmo nível de aninhamento, já que seus artigos semelhantes mais próximos em cada arquivo - não suponha que adicioná-la a uma cubra a outra.
-* Deixe as alterações do documento não confirmadas na ramificação. Não execute `git commit` (ou `git add`) como parte dessa habilidade - o usuário confirma quando está pronto, depois de revisar as alterações. Confirme somente se o usuário solicitar explicitamente.
+* Deixe as alterações do documento não confirmadas na ramificação. Nunca execute `git commit` ou `git add`, mesmo que seja solicitado ao meio da tarefa que &quot;termine&quot; - o usuário confirma depois de revisar as alterações.
+* Os artigos existentes neste repositório usam terminações de linha CRLF. Ao editar um, preserve o CRLF. A ferramenta `Edit` pode falhar ao corresponder texto multilinha em arquivos CRLF. Portanto, faça a alteração com um script (por exemplo, Python, bytes de leitura e gravação e conversão de `\n` em `\r\n`) e confirme depois com `git diff --ignore-cr-at-eol --stat` que somente as linhas desejadas foram alteradas.
+* Se o usuário compartilhar uma captura de tela da interface do usuário, como uma caixa de diálogo de conexão, use-a para confirmar rótulos e campos exatos e para resolver sinalizadores `BECKY CHECK ME` abertos. É material de referência apenas e não entra no artigo.
 
 ## Etapa 4: criar a tarefa do Workfront
 
@@ -92,6 +98,8 @@ O campo `description` tem um limite rígido de 4.000 caracteres. Se o texto comp
 1. Em vez disso, crie a tarefa primeiro com um curto `description`: Título do recurso, Data de lançamento esperada, Anúncio de necessidades, um resumo em uma linha da solicitação, uma observação de que o texto completo da solicitação é postado como o primeiro comentário na tarefa e o link do thread do Slack.
 1. Em seguida, poste o texto completo e textual da mensagem do Slack (todos os campos de modelo, não uma paráfrase) como um comentário na tarefa recém-criada, via `comment-stream_create_comment` (`objectCode` `task`, `objectID` a ID da nova tarefa) - esta ferramenta não tem limite de comprimento comparável. Incluir `content` (texto sem formatação) e `contentHTML` (estruturado com títulos/listas, não apenas marcas `<p>` puras).
 
+Texto da nota de versão para o campo `DE:Release notes`: inicie a descrição com o benefício para o usuário, no formato &quot;Para {benefit}, temos {change}.&quot; Por exemplo, &quot;Para impedir que suas integrações sejam interrompidas quando uma pessoa deixa a empresa, adicionamos ...&quot;.
+
 Formato da nota de versão para o campo `DE:Release notes`. Sempre comece com `***FUSION***` em sua própria linha, em seguida, uma linha em branco e, em seguida, o título. Isso marca a nota como pertencente ao Fusion (em vez do Core Workfront) rapidamente:
 
 ```markdown
@@ -110,7 +118,7 @@ Antes de criar a chamada, chame `read_workflow_docs` com `workfront://tools/crea
 
 Relatar claramente:
 
-* A ramificação criada (confirmada localmente, não enviada e nenhuma solicitação de recepção aberta - de acordo com a Etapa 2).
+* A ramificação em que você trabalhou (nada confirmado, enviado por push ou aberto como uma solicitação de pull - por Etapa 2).
 * Quais arquivos de documento você alterou e o que adicionou.
 * Que os artigos alterados estão listados no campo `Articles to update` da tarefa.
 * O nome da ramificação inserido no campo `Documentation Branch` da tarefa.

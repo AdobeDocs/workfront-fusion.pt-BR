@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 06b6c3b3a37d2b66eae61951ffc0aaf558d1b180
+source-git-commit: 402f620bfda24f5fbda4d53a4e00e9d3cc3d2d70
 workflow-type: tm+mt
-source-wordcount: '1806'
-ht-degree: 17%
+source-wordcount: '1843'
+ht-degree: 16%
 ---
 # Módulos do Workfront Fusion
 
@@ -62,7 +62,7 @@ Para obter mais detalhes sobre as informações contidas nesta tabela, consulte 
     <tbody> 
      <tr> 
       <td role="rowheader">[!UICONTROL Connection type]</td> 
-      <td>Selecione o tipo de conexão que deseja criar.</td> 
+      <td>O Select exibe o tipo de conexão que você deseja criar.</td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Connection name]</td> 
@@ -82,7 +82,7 @@ Para obter mais detalhes sobre as informações contidas nesta tabela, consulte 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Região]</td> 
-      <td>Selecione a região do Fusion para essa conexão.</td> 
+      <td>O Select exibe a região do Fusion para essa conexão.</td> 
      </tr> 
     </tbody> 
    </table>
@@ -120,11 +120,11 @@ Esse módulo de acionamento inicia um cenário quando os registros do Workfront 
   </tr> 
   <tr> 
    <td role="rowheader">Observar</td> 
-   <td>Selecione o tipo de alteração que você deseja que o módulo observe.</td> 
+   <td><p>Select o tipo de alteração que você deseja que o módulo observe:</p><ul><li><b>Somente novos registros</b>: inicia o cenário quando um registro é criado.</li><li><b>Somente registros atualizados</b>: inicia o cenário quando um registro existente é atualizado.</li><li><b>Registros novos e atualizados</b>: inicia o cenário quando um registro é criado ou atualizado.</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader">Tipo de registro</td> 
-   <td>Selecione o tipo de registro que deseja observar: <b>Cenário</b> ou <b>Execução</b>.</td> 
+   <td>Select o tipo de registro que você deseja assistir: <b>Cenário</b> ou <b>Execução</b>.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">ID do cenário</td> 
@@ -168,7 +168,7 @@ Esse módulo faz uma cópia do registro especificado.
   </tr> 
   <tr> 
    <td role="rowheader">Tipo de registro</td> 
-   <td> Selecione o tipo de registro que deseja clonar. </td> 
+   <td> Select é o tipo de registro que você deseja clonar. </td> 
   </tr> 
   <tr> 
    <td role="rowheader">ID do cenário / ID do gancho / ID da estrutura de dados</td> 
@@ -222,7 +222,7 @@ Este módulo exclui um registro especificado.
   </tr> 
   <tr> 
    <td role="rowheader">Tipo de registro</td> 
-   <td> Selecione o tipo de registro que deseja excluir. </td> 
+   <td> O Select exibe o tipo de registro que você deseja excluir. </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Outros campos</td> 
@@ -245,11 +245,11 @@ Este módulo retorna uma lista paginada de registros usando paginação baseada 
   </tr> 
   <tr> 
    <td role="rowheader">Tipo de registro</td> 
-   <td>Selecione o tipo de registro do qual você deseja retornar uma lista.</td> 
+   <td>Select o tipo de registro do qual você deseja retornar uma lista.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Campos</td> 
-   <td>Selecione os campos que deseja incluir nos resultados.</td> 
+   <td>Select quaisquer campos que você deseja incluir nos resultados.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Propriedade</td> 
@@ -265,11 +265,11 @@ Este módulo retorna uma lista paginada de registros usando paginação baseada 
   </tr> 
   <tr> 
    <td role="rowheader">Ordenar por</td> 
-   <td>Selecione o campo pelo qual deseja ordenar os resultados.</td> 
+   <td>Select o campo pelo qual você deseja ordenar os resultados.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Direção</td> 
-   <td>Selecione se deseja ordenar os resultados em ordem crescente ou decrescente.</td> 
+   <td>Select se você deseja ordenar resultados crescentes ou decrescentes.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -288,7 +288,7 @@ Este módulo recupera o registro especificado
   </tr> 
   <tr> 
    <td role="rowheader">Tipo de registro</td> 
-   <td> Selecione o tipo de registro que deseja excluir. </td> 
+   <td> O Select exibe o tipo de registro que você deseja excluir. </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Outros campos</td> 
@@ -311,7 +311,7 @@ Atualiza um registro especificado.
   </tr> 
   <tr> 
    <td role="rowheader">Tipo de registro</td> 
-   <td> Selecione o tipo de registro que deseja atualizar. </td> 
+   <td> O Select exibe o tipo de registro que você deseja atualizar. </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Nome</td> 
@@ -343,7 +343,7 @@ Esse módulo exporta logs de atividades.
   </tr> 
   <tr> 
    <td role="rowheader">Tipo do arquivo</td> 
-   <td>Selecione o formato de arquivo para o qual deseja exportar logs.</td> 
+   <td>Select o formato de arquivo para o qual você deseja exportar logs.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Propriedade</td> 
@@ -359,11 +359,11 @@ Esse módulo exporta logs de atividades.
   </tr> 
   <tr> 
    <td role="rowheader">Ordenar por</td> 
-   <td>Selecione o campo pelo qual deseja ordenar os resultados.</td> 
+   <td>Select o campo pelo qual você deseja ordenar os resultados.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Direção</td> 
-   <td>Selecione se deseja ordenar os resultados em ordem crescente ou decrescente.</td> 
+   <td>Select se você deseja ordenar resultados crescentes ou decrescentes.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -425,7 +425,7 @@ Esse módulo obtém as dependências do registro.
    <td> <p>Para obter instruções sobre como conectar o Workfront Fusion ao Workfront Fusion, consulte <a href="#connect-workfront-fusion-to-workfront-fusion" class="MCXref xref">Conectar o Workfront Fusion ao Workfront Fusion</a> neste artigo.</p> </td> 
   <tr> 
    <td role="rowheader">Tipo de registro</td> 
-   <td> Selecione o tipo de registro para o qual deseja recuperar dependências. </td> 
+   <td> Select o tipo de registro para o qual você deseja recuperar dependências. </td> 
   </tr> 
   <tr> 
    <td role="rowheader">ID do cenário / ID do gancho</td> 
@@ -449,11 +449,11 @@ Este módulo identifica o que depende de um determinado recurso. Use este módul
   </tr> 
   <tr> 
    <td role="rowheader">Tipo de registro</td> 
-   <td>Selecione o tipo de registro que deseja verificar para dependentes.</td> 
+   <td>Select o tipo de registro que você deseja verificar para dependentes.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Tipo</td> 
-   <td>Selecione o tipo de dependentes que deseja verificar.</td> 
+   <td>Select o tipo de dependentes que você deseja verificar.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">ID</td> 
@@ -492,11 +492,11 @@ Este módulo retorna uma lista paginada de cenários que fazem referência à co
   </tr> 
   <tr> 
    <td role="rowheader">Ordenar por</td> 
-   <td>Selecione o campo pelo qual deseja ordenar os resultados.</td> 
+   <td>Select o campo pelo qual você deseja ordenar os resultados.</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Direção</td> 
-   <td>Selecione se deseja ordenar os resultados em ordem crescente ou decrescente.</td> 
+   <td>Select se você deseja ordenar resultados crescentes ou decrescentes.</td> 
   </tr> 
  </tbody> 
 </table>

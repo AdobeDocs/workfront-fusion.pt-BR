@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: e132d1a8d365295c887520dfd1243773dcf61263
+source-git-commit: ddba13c9b0e8ad8eafd2bb4a44efcbd741f99a00
 workflow-type: tm+mt
-source-wordcount: '1397'
+source-wordcount: '1505'
 ht-degree: 2%
 ---
 # Exibir o painel de Insights de uma organização
@@ -69,12 +69,18 @@ No painel do Fusion Insights, é possível ver as seguintes métricas.
 Essa tabela lista cada execução de cenário de falha ou aviso em sua organização para que você possa encontrar e solucionar problemas sem sair do painel.
 * **Operações da Organização**
 Este gráfico permite exibir o número de operações usadas em sua organização. Você pode selecionar equipes ou cenários específicos e exibir operações na última semana, mês ou ano.
-* **Principais cenários por operações**
-Este gráfico permite exibir quais cenários estão usando mais operações. Você pode selecionar equipes específicas ou exibir dados do último dia, semana ou mês.
 * **Operações por Conector**
-Este gráfico de rosca mostra quais conectores executam a maioria das operações de sua organização no período selecionado. Os oito principais conectores são listados individualmente, e o restante é agrupado como **Outros**.
+Este gráfico de rosca mostra quais conectores executam a maioria das operações de sua organização na última semana, mês ou ano. Os oito principais conectores são listados individualmente, e o restante é agrupado como **Outros**.
 
   Para ver os detalhes de um conector, passe o mouse sobre a seção do gráfico. Uma janela mostra o nome do conector, o número de operações e sua participação no total de operações.
+* **Operações por equipe**
+Esta lista classificada mostra as equipes que executaram mais operações na última semana, mês ou ano, com a parte de cada equipe do total. Para filtrar os outros widgets de um grupo, clique no grupo.
+* **Principais cenários por operações**
+Este gráfico permite exibir quais cenários estão usando mais operações. Você pode selecionar equipes específicas ou exibir dados do último dia, semana ou mês.
+
+>[!NOTE]
+>
+>O período selecionado na parte superior das seções Operações se aplica a todas as métricas dessa seção.
 
 <!--
 
@@ -99,6 +105,10 @@ Este gráfico de rosca mostra quais conectores executam a maioria das operaçõe
 
 ## Exibir o Painel do Fusion Insights
 
+Você pode abrir o Painel do Fusion Insights a partir da navegação à esquerda para exibir as métricas de execução de toda a organização ou abri-lo a partir de um cenário para ver o widget **[!UICONTROL Operações da Organização]** já filtrado para esse cenário e sua equipe.
+
+### Exibir o Painel do Fusion Insights para toda a organização
+
 1. No Fusion, clique em **Insights** na navegação à esquerda.
 
    O Painel é aberto.
@@ -112,6 +122,24 @@ Este gráfico de rosca mostra quais conectores executam a maioria das operaçõe
 1. Para alterar o intervalo de tempo do painel, abra o campo Intervalo de tempo no canto superior direito do painel e selecione um novo intervalo de tempo. O período mais longo disponível é de 24 horas e o mais curto é de 15 minutos.
 1. Para atualizar os gráficos, clique no ícone Atualizar próximo ao canto superior direito do painel.
 1. Para exibir um pool de trabalhadores diferente, clique no campo Pool próximo ao canto superior esquerdo do painel e selecione o pool que deseja exibir.
+
+### Abrir o painel de Insights em um cenário
+
+Você pode abrir o painel de Insights com o widget **[!UICONTROL Operações da Organização]** filtrado para um cenário e uma equipe específicos.
+
+Para acessar a página de Insights a partir de um cenário:
+
+1. Abra a página de detalhes do cenário:
+
+   1. Clique na guia **[!UICONTROL Cenário]** no painel esquerdo e, em seguida, clique no cenário sobre o qual deseja obter detalhes.
+
+      Ou
+
+      Se você estiver trabalhando no cenário no editor de cenários, clique na seta para a esquerda ![Sair da seta de edição](assets/exit-editing-arrow.png) próximo ao canto superior esquerdo da janela.
+1. Clique na guia **Relatórios** próxima à parte superior da página.
+
+   O widget **[!UICONTROL Operações da Organização]** abre filtrado para esse cenário e equipe, e a página rola até o widget.
+   Se você tiver removido o widget da página, será exibido um aviso com o botão **[!UICONTROL Adicionar widget]**.
 
 ## Personalizar o painel de Insights
 
@@ -164,24 +192,6 @@ Nos widgets **[!UICONTROL Operações da Organização]** e **[!UICONTROL Princi
 >[!NOTE]
 >
 >O filtro de cenário no Log de Execuções não corresponde na ID.
-
-## Abrir o painel de Insights em um cenário
-
-Você pode abrir o painel de Insights com o widget **[!UICONTROL Operações da Organização]** filtrado para um cenário e uma equipe específicos.
-
-Para acessar a página de Insights a partir de um cenário:
-
-1. Abra a página de detalhes do cenário:
-
-   1. Clique na guia **[!UICONTROL Cenário]** no painel esquerdo e, em seguida, clique no cenário sobre o qual deseja obter detalhes.
-
-      Ou
-
-      Se você estiver trabalhando no cenário no editor de cenários, clique na seta para a esquerda ![Seta para edição de saída](assets/exit-editing-arrow.png) próxima ao canto superior esquerdo da janela.
-      1. Clique na guia **Relatórios** próxima à parte superior da página.
-
-* O widget **[!UICONTROL Operações da Organização]** abre filtrado para esse cenário e equipe, e a página rola até o widget.
-* Se você tiver removido o widget da página, será exibido um aviso com o botão **[!UICONTROL Adicionar widget]**.
 
 ## Usar modo escuro
 
