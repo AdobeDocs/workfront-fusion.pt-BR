@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 21dd35cc2e766e508763ad8cc784803d9b6a4f8f
 workflow-type: tm+mt
-source-wordcount: '3825'
-ht-degree: 99%
+source-wordcount: '4406'
+ht-degree: 87%
 ---
 # Módulos do Adobe Experience Manager Assets
 
@@ -111,15 +111,21 @@ Para criar uma conexão para os módulos do Adobe Experience Manager Assets:
 
      Esta configuração requer informações do Adobe Admin Console.
 
-   * **AEM Assets Basic (Adobe Managed Services)**
+   * **AEM Assets Basic**
 
-     Esta configuração requer um nome de usuário e uma senha.
+     Essa configuração é para o Adobe Managed Services e requer um nome de usuário e senha.
+
+   * **AEM Assets de servidor para servidor**
+
+     Essa configuração exige credenciais de servidor para servidor do OAuth do AEM Developer Console.
 
 3. Preencha os campos para o tipo de conexão que você está criando.
 
    Para o AEM Assets as a Cloud Service, consulte [Configurar a conexão do AEM Assets as a Cloud Service](#configure-the-connection-for-aem-assets-as-a-cloud-service).
 
-   Para o AEM Assets Basic (Adobe Managed Services), consulte [Configurar a conexão do AEM Assets Basic](#configure-the-connection-for-aemassets-basic-adobe-managed-services).
+   Para AEM Assets Basic, consulte [Configurar a conexão para AEM Assets Basic](#configure-the-connection-for-aemassets-basic-adobe-managed-services).
+
+   Para AEM Assets Server-to-Server, consulte [Configurar a conexão do AEM Assets Server-to-Server](#configure-the-connection-for-aem-assets-server-to-server).
 
 4. Clique em **Continuar** para salvar a conexão e retornar ao módulo.
 
@@ -187,6 +193,10 @@ Para criar uma conexão para os módulos do Adobe Experience Manager Assets:
                   <td role="rowheader">URL de autenticação</td>
                   <td>Insira o URL de autenticação desta conta.</td>
               </tr>
+              <tr>
+                  <td role="rowheader">Certificado de Autoridade de Certificação Confiável (PEM)</td>
+                  <td>Opcional. Clique em <b>Mostrar configurações avançadas</b> para exibir este campo. Use-a se o servidor do Adobe Experience Manager usar um certificado de uma autoridade de certificação privada ou um certificado autoassinado. Para obter instruções, consulte <a href="#trusted-ca-certificate-pem">Certificado de autoridade de certificação confiável (PEM)</a>.</td>
+              </tr>
           </tbody>
       </table>
 
@@ -215,8 +225,101 @@ Para criar uma conexão para os módulos do Adobe Experience Manager Assets:
                 <td role="rowheader">Senha</td>
                 <td>Insira a senha da conta do AEM Assets que essa conexão usa.</td>
             </tr>
+            <tr>
+                <td role="rowheader">Certificado de Autoridade de Certificação Confiável (PEM)</td>
+                <td>Opcional. Clique em <b>Mostrar configurações avançadas</b> para exibir este campo. Use-a se o servidor do Adobe Experience Manager usar um certificado de uma autoridade de certificação privada ou um certificado autoassinado. Para obter instruções, consulte <a href="#trusted-ca-certificate-pem">Certificado de autoridade de certificação confiável (PEM)</a>.</td>
+            </tr>
         </tbody>
     </table>
+
+### Configurar a conexão do servidor para o servidor do AEM Assets {#configure-the-connection-for-aem-assets-server-to-server}
+
+Você pode usar a conexão Servidor a Servidor nos seguintes módulos:
+
+* Concluir upload
+* Copiar uma pasta ou um ativo
+* Criar um registro
+* Excluir uma pasta, um ativo ou uma representação
+* Obter uma lista de pastas
+* Obter armazenamento pré-assinado
+* Iniciar upload
+* Mover uma pasta ou um ativo
+* Atualizar um registro
+* Fazer upload de um ativo
+
+>[!NOTE]
+>
+>A seleção da conexão Servidor a Servidor em um módulo não concede permissões adicionais do AEM. A conta técnica ainda precisa de acesso ao ambiente, às pastas e às operações relevantes.
+
+<table style="table-layout:auto"> 
+        <col/>
+        <col/>
+        <tbody>
+            <tr>
+                <td role="rowheader">Nome da conexão</td>
+                <td>Insira um nome para essa conexão.</td>
+            </tr>
+            <tr>
+                <td role="rowheader">URL da instância sem uma barra final</td>
+                <td>Insira o URL para a instância do Adobe Experience Manager. Não inclua uma barra <code>/</code> no final do URL.</td>
+            </tr>
+            <tr>
+                <td role="rowheader">Opções de preenchimento dos detalhes da conta</td>
+                <td>
+                    <p>A Select explica como você deseja fornecer suas credenciais:</p>
+                    <ul>
+                        <li><p><b>Fornecer JSON</b>: cole as credenciais como JSON.</p></li>
+                        <li><p><b>Inserir manualmente</b>: insira cada valor em seu próprio campo.</p></li>
+                    </ul>
+                    <p>As conexões existentes que você configurou manualmente continuam a funcionar.</p>
+                </td>
+            </tr>
+            <tr>
+                <td role="rowheader">Detalhes técnicos da conta no formato JSON</td>
+                <td>
+                    <p>Se estiver fornecendo o JSON, cole as credenciais OAuth de servidor para servidor baixadas do AEM Developer Console quando você criou o segredo do cliente. O Workfront Fusion aceita o JSON bruto ou o JSON encapsulado em um objeto <code>integration</code>.</p>
+                    <p>O JSON deve conter o seguinte:</p>
+                    <ul>
+                        <li><p>O nome de host do ponto de extremidade IMS</p></li>
+                        <li><p>Os escopos OAuth</p></li>
+                        <li><p>A ID de cliente da conta técnica</p></li>
+                        <li><p>O valor do segredo do cliente. Use o valor, não a ID do segredo.</p></li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td role="rowheader">ID do cliente</td>
+                <td>Se estiver inserindo detalhes manualmente, insira a ID do cliente da conta técnica no AEM Developer Console.</td>
+            </tr>
+            <tr>
+                <td role="rowheader">Segredo do cliente</td>
+                <td>Se estiver inserindo detalhes manualmente, insira o valor do segredo do cliente no AEM Developer Console. Insira o valor, não a ID do segredo.</td>
+            </tr>
+            <tr>
+                <td role="rowheader">Escopos</td>
+                <td>Se estiver inserindo detalhes manualmente, insira os escopos OAuth para a conexão.</td>
+            </tr>
+            <tr>
+                <td role="rowheader">Certificado de Autoridade de Certificação Confiável (PEM)</td>
+                <td>Opcional. Clique em <b>Mostrar configurações avançadas</b> para exibir este campo. Use-a se o servidor do Adobe Experience Manager usar um certificado de uma autoridade de certificação privada ou um certificado autoassinado. Para obter instruções, consulte <a href="#trusted-ca-certificate-pem">Certificado de autoridade de certificação confiável (PEM)</a>.</td>
+            </tr>
+        </tbody>
+    </table>
+
+### Certificado de Autoridade de Certificação Confiável (PEM) {#trusted-ca-certificate-pem}
+
+As conexões servidor a servidor do AEM Assets as a Cloud Service, AEM Assets Basic e AEM Assets têm um campo avançado opcional, **Certificado de autoridade de certificação (PEM)**. Ele permite que você confie em uma autoridade de certificação privada ou em um certificado de servidor do AEM autoassinado. Isso é útil principalmente se você usar um servidor Adobe Experience Manager local.
+
+Para usar este campo:
+
+* Cole o certificado PEM público completo, incluindo suas `BEGIN CERTIFICATE` e `END CERTIFICATE` linhas.
+* Para confiar em mais de um certificado, como uma CA raiz e uma CA intermediária, cole-as no mesmo campo.
+* Nunca forneça uma chave privada.
+* Se o servidor usar um certificado normalmente confiável para o público, deixe o campo vazio.
+
+>[!NOTE]
+>
+>A verificação de certificado permanece habilitada. O certificado do servidor deve ser válido, não expirado e corresponder ao nome do host no URL da instância. Fornecer um certificado não ignora o incluir na lista de permissões, a autenticação ou as permissões do AEM da rede.
 
 
 ## Módulos do Adobe Experience Manager Assets e seus campos
