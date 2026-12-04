@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 850372a59529141a31a1a55035c55a3e506e69fb
+source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
 workflow-type: tm+mt
-source-wordcount: '516'
+source-wordcount: '517'
 ht-degree: 20%
 ---
 # Resolver erros tratados pela diretiva Quebra
@@ -58,7 +58,7 @@ Você pode resolver o erro manualmente atualizando o cenário (se necessário) e
 Você também pode configurar o cenário para processar automaticamente uma execução incompleta reexecutando o cenário. Para configurar o módulo para processar execuções incompletas:
 
 1. Clique na guia **[!UICONTROL Cenários]** no painel esquerdo.
-1. Selecione o cenário no qual deseja adicionar a solução alternativa.
+1. Select o cenário em que você deseja adicionar a solução alternativa.
 1. Clique em qualquer lugar no cenário para entrar no editor de cenários.
 1. Clique no ícone **Controle de Fluxo** ![Controle de fluxo](assets/flow-control-icon.png) e selecione **Quebra**.
 1. No módulo Break, habilite a opção [!UICONTROL **Concluir execução automaticamente**].
@@ -82,4 +82,4 @@ Há algumas exceções para execuções que estão sendo armazenadas em Execuç�
 
 ## Recursos
 
-Para obter mais informações, consulte [Permitir o armazenamento de execuções incompletas](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-incomplete-executions) no artigo Definir configurações de cenário.
+Para obter mais informações, consulte [Permitir o armazenamento de execuções incompletas](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-of-incomplete-executions) no artigo Definir configurações de cenário.

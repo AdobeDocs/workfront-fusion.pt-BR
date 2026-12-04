@@ -12,10 +12,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: cc160f0e8c2465b4f102b6d1755088335b2a9fe5
+source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
 workflow-type: tm+mt
-source-wordcount: '1757'
-ht-degree: 5%
+source-wordcount: '1950'
+ht-degree: 4%
 ---
 # Definir configurações do cenário
 
@@ -146,7 +146,25 @@ Para obter mais informações sobre avisos, consulte [Tipos de erro](/help/workf
 
 ### [!UICONTROL Confirmação automática]
 
-As configurações de [!UICONTROL Confirmação automática] se aplicam a transações e definem a maneira de processar um cenário. Se a opção Confirmar automaticamente estiver ativada, a fase de confirmação em cada módulo será iniciada imediatamente após a conclusão da fase de operação. Com a opção Confirmar automaticamente desativada, nenhuma confirmação ocorre até que as operações sejam executadas para todos os módulos (esse é o modo padrão).
+A configuração [!UICONTROL Confirmação automática] se aplica a transações e define como um cenário é processado. Essa configuração está ativada por padrão para novos cenários.
+
+* **Em:** a fase de confirmação de cada módulo começa imediatamente após a conclusão da fase de operação desse módulo. Os dados são confirmados imediatamente e não podem ser restaurados se ocorrer um erro.
+* **Desativado:** Não ocorrerá confirmação até que a fase de operação seja concluída para todos os módulos do cenário.
+
+Nem todos os módulos são compatíveis com a transacionalidade. As transações são suportadas apenas por módulos marcados com a tag &quot;ACID&quot;.
+
+Desative a [!UICONTROL Confirmação automática] quando precisar que todos os módulos tenham êxito antes que as alterações sejam confirmadas. Por exemplo, desative-a quando uma falha em um módulo posterior precisar reverter as alterações feitas pelos módulos anteriores.
+
+Para obter informações sobre como as configurações de confirmação afetam execuções com falha, consulte [[!UICONTROL Último acionador de confirmação]](#commit-trigger-last) e [[!UICONTROL Permitir armazenamento de execuções incompletas]](#allow-storing-of-incomplete-executions).
+
+### [!UICONTROL Confirmar acionador por último]
+
+A configuração [!UICONTROL Confirmar último gatilho] controla quando o módulo do gatilho é confirmado. Essa configuração está ativada por padrão para novos cenários.
+
+* **Ligado:** o gatilho só confirma depois que o restante da execução do cenário é bem-sucedida. Se um módulo falhar, o acionador não será confirmado, portanto, o item com falha será selecionado novamente na próxima execução.
+* **Desativado:** o acionador confirma anteriormente na execução. Um item que falhar posteriormente na execução pode ser ignorado sem aviso prévio.
+
+Deixe o [!UICONTROL acionador de confirmação por último] ativado, a menos que você tenha um motivo específico para desativá-lo. Por exemplo, desative-o quando o reprocessamento de um item com falha causasse efeitos colaterais duplicados.
 
 ### Número máximo de ciclos
 
