@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1744'
-ht-degree: 9%
+source-wordcount: '1780'
+ht-degree: 8%
 ---
 # Encadear vários cenários juntos
 
@@ -33,6 +33,8 @@ Você pode chamar vários cenários filho de um cenário pai e chamar um cenári
 Quando um cenário pai está aguardando que um cenário filho retorne dados, esse tempo não é contabilizado em relação ao tempo limite do cenário pai. Por exemplo, um cenário pai chama cinco cenários filhos, cada um leva 10 minutos para ser executado, para um total de 50 minutos. Os módulos no próprio cenário pai levam 15 minutos para serem executados. O cenário principal não atinge o tempo limite, mesmo que um total de 65 minutos tenha passado, o que está acima do tempo limite de 40 minutos.
 
 Para obter mais informações sobre as medidas de proteção de desempenho do Fusion, incluindo tempos limite, consulte [Medidas de proteção de desempenho do Fusion](/help/workfront-fusion/references/scenarios/fusion-performance-guardrails.md).
+
+Para obter informações sobre como usar cenários encadeados para acelerar o processamento, incluindo disparar e esquecer e fan-out, consulte [Cadeia: aguardar ou disparar e esquecer](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#chain-wait-or-fire-and-forget) e [Dividir para cenários filhos](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#fan-out-to-child-scenarios) no artigo Acelerar cenários.
 
 Para obter instruções sobre como configurar módulos de Cadeia, consulte [Módulos de Cadeia](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/chain-modules.md).
 

@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: b800142d824927e5765eed50a831731e6b5d9925
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '483'
-ht-degree: 19%
+source-wordcount: '506'
+ht-degree: 18%
 ---
 # Pools de trabalhadores
 
@@ -58,6 +58,8 @@ Um pool de trabalhadores é uma maneira de processar execuções de cenário em 
 * Uma fila de execução.
 
 Quando um cenário é executado, ele passa para a fila de execução do pool de trabalhadores. Os funcionários no pool extraem continuamente as tarefas do pool de execução e as processam em paralelo.
+
+Para obter mais informações sobre como os cenários compartilham trabalhadores e sobre como acelerar ou controlar como os cenários são executados, consulte [Acelerar cenários](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md).
 
 Se a profundidade da fila de execução aumentar e todos os workers existentes estiverem sendo usados, o Workfront Fusion dimensionará automaticamente o pool adicionando mais workers. Esse dimensionamento é dinâmico e orientado por eventos, o que significa exatos de capacidade ou contratos com base na carga em tempo real sem a ação da sua empresa ou da sua organização.
 

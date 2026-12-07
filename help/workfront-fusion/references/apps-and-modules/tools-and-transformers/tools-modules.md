@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '2290'
+source-wordcount: '2317'
 ht-degree: 4%
 ---
 # [!UICONTROL Ferramentas]
@@ -138,7 +138,7 @@ Este módulo retorna um valor incrementado em 1 após cada ciclo ou execução d
  <tbody> 
   <tr> 
    <td role="rowheader">[!UICONTROL Redefinir um valor]</td> 
-   <td> <p>Selecione quando deseja que o módulo redefina o valor. É quando você deseja que o valor recomece no primeiro valor.</p> 
+   <td> <p>Select quando quiser que o módulo redefina o valor. É quando você deseja que o valor recomece no primeiro valor.</p> 
     <ul> 
      <li>[!UICONTROL Após um ciclo]</li> 
      <li>[!UICONTROL Após a execução de um cenário]</li> 
@@ -187,7 +187,7 @@ Este módulo cria variáveis que podem ser mapeadas por outros módulos na rota.
   </tr> 
   <tr> 
    <td>[!UICONTROL Tempo de vida da variável] </td> 
-   <td> <p>Selecione por quanto tempo você deseja que as variáveis permaneçam válidas (mantenha o mesmo valor).</p> 
+   <td> <p>Select por quanto tempo você deseja que as variáveis permaneçam válidas (mantenha o mesmo valor).</p> 
     <ul> 
      <li><strong>[!UICONTROL Um ciclo]</strong>: A variável é válida para um ciclo. Isso é útil quando vários webhooks em uma execução de cenário são recebidos, pois mais webhooks criam mais ciclos. </li> 
      <li><strong>[!UICONTROL One execution]</strong>: a variável é válida para uma execução de cenário. Uma execução pode conter um ou mais ciclos.</li> 
@@ -210,7 +210,7 @@ Este módulo cria uma variável que pode ser mapeada por outros módulos na rota
   </tr> 
   <tr> 
    <td>[!UICONTROL Tempo de vida da variável] </td> 
-   <td> <p>Selecione por quanto tempo você deseja que as variáveis permaneçam válidas (mantenha o mesmo valor).</p> 
+   <td> <p>Select por quanto tempo você deseja que as variáveis permaneçam válidas (mantenha o mesmo valor).</p> 
     <ul> 
      <li><strong>[!UICONTROL Um ciclo]</strong>: A variável é válida para um ciclo. Útil quando vários webhooks em uma execução de cenário são recebidos (mais webhooks = mais ciclos). </li> 
      <li><strong>[!UICONTROL One execution]</strong>: a variável é válida para uma execução de cenário. Uma execução pode conter um ou mais ciclos.</li> 
@@ -228,6 +228,8 @@ Este módulo cria uma variável que pode ser mapeada por outros módulos na rota
 Esse módulo permite atrasar o fluxo do cenário por até 300 segundos (5 minutos).
 
 Essa função pode ser útil, por exemplo, para reduzir a carga do servidor de serviço [!DNL target] ou imitar o comportamento humano ao enviar SMS ou emails em massa.
+
+Um cenário de suspensão contém um trabalhador que não está disponível para outros cenários no pool de trabalhadores. Para obter mais informações, consulte [Esperas](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sleeps) no artigo Cenários de aceleração.
 
 <table style="table-layout:auto"> 
  <col> 
@@ -269,11 +271,11 @@ Esse módulo permite recuperar valores numéricos, aplicar uma das funções sel
  <tbody> 
   <tr> 
    <td> <p>[!UICONTROL módulo Source]</p> </td> 
-   <td> <p>Selecione o módulo do qual deseja agregar campos.</p> </td> 
+   <td> <p>Select o módulo do qual deseja agregar campos.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Função de agregação]</p> </td> 
-   <td> <p>Selecione a função que deseja usar para agregar os valores.</p> </td> 
+   <td> <p>Select a função que deseja usar para agregar os valores.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Agrupar por]</p> </td> 
@@ -300,19 +302,19 @@ Este módulo mescla valores dos campos selecionados de pacotes recebidos em um �
  <tbody> 
   <tr> 
    <td> <p>[!UICONTROL módulo Source]</p> </td> 
-   <td> <p>Selecione o módulo do qual deseja agregar campos.</p> </td> 
+   <td> <p>Select o módulo do qual deseja agregar campos.</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL Campos Agregados]</td> 
-   <td> <p> Selecione os campos do módulo selecionado acima que contêm valores que você deseja agregar em um pacote.</p> </td> 
+   <td> <p> Select os campos do módulo selecionado acima que contêm valores que você deseja agregar em um pacote.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Separador de coluna]</p> </td> 
-   <td> <p>Selecione ou insira o tipo de separador que separará as colunas de valor de campo no pacote resultante. Se você selecionar [!UICONTROL Outro], insira o caractere que deseja usar para separar valores no campo separador.</p> </td> 
+   <td> <p>Select ou insira o tipo de separador que separará as colunas de valor de campo no pacote resultante. Se você selecionar [!UICONTROL Outro], insira o caractere que deseja usar para separar valores no campo separador.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Separador de linha]</p> </td> 
-   <td> <p>Selecione ou insira o tipo de separador que separará as linhas de valor de campo no pacote resultante. Se você selecionar [!UICONTROL Outro], insira o caractere que deseja usar para separar valores no campo separador.</p> </td> 
+   <td> <p>Select ou insira o tipo de separador que separará as linhas de valor de campo no pacote resultante. Se você selecionar [!UICONTROL Outro], insira o caractere que deseja usar para separar valores no campo separador.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Agrupar por]</p> </td> 
@@ -320,7 +322,7 @@ Este módulo mescla valores dos campos selecionados de pacotes recebidos em um �
   </tr> 
   <tr> 
    <td>[!UICONTROL Parar processamento após uma agregação vazia]</td> 
-   <td>Selecione esta opção para interromper o cenário quando não houver resultados.</td> 
+   <td>Select usa esta opção para interromper o cenário quando não há resultados.</td> 
   </tr> 
  </tbody> 
 </table>
@@ -335,11 +337,11 @@ Este módulo mescla os valores dos campos selecionados de pacotes recebidos em u
  <tbody> 
   <tr> 
    <td> <p>[!UICONTROL módulo Source]</p> </td> 
-   <td> <p>Selecione o módulo do qual deseja agregar campos.</p> </td> 
+   <td> <p>Select o módulo do qual deseja agregar campos.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Separador de linha]</p> </td> 
-   <td> <p>Selecione ou insira o tipo de separador que separará as linhas de valor de campo no pacote resultante. Se você selecionar [!UICONTROL Outro], insira o caractere que deseja usar para separar valores no campo separador.</p> </td> 
+   <td> <p>Select ou insira o tipo de separador que separará as linhas de valor de campo no pacote resultante. Se você selecionar [!UICONTROL Outro], insira o caractere que deseja usar para separar valores no campo separador.</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Agrupar por]</p> </td> 
@@ -347,7 +349,7 @@ Este módulo mescla os valores dos campos selecionados de pacotes recebidos em u
   </tr> 
   <tr> 
    <td>[!UICONTROL Parar processamento após uma agregação vazia]</td> 
-   <td>Selecione esta opção para interromper o cenário quando não houver resultados.</td> 
+   <td>Select usa esta opção para interromper o cenário quando não há resultados.</td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL Text]</td> 
@@ -397,11 +399,11 @@ Converte o texto de entrada inserido (ou dados binários) na codificação selec
   </tr> 
   <tr> 
    <td>[!UICONTROL Página de código de dados de entrada]</td> 
-   <td> <p>Selecione o tipo de codificação dos dados de entrada. </p> </td> 
+   <td> <p>Select o tipo de codificação dos dados de entrada. </p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Página de código de dados de saída]</p> </td> 
-   <td> <p>Selecione o tipo de codificação dos dados de destino (saída).</p> </td> 
+   <td> <p>Select o tipo de codificação dos dados de destino (saída).</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -427,7 +429,7 @@ Verifica o valor de entrada para obter uma correspondência com a lista de valor
      <ul> 
       <li>Para obter a lista completa de metacaracteres, consulte <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions">Expressões regulares</a> em documentos da Web do MDN.</li> 
       <li>Para um tutorial sobre como criar expressões regulares, recomendamos <a href="https://regexone.com/">RegexOne</a>.</li> 
-      <li>Para experimentar expressões regulares, recomendamos o site <a href="https://regex101.com/">Expressões regulares 101</a>. Selecione a VARIÁVEL ECMAScript (JavaScript) no painel esquerdo.</li> 
+      <li>Para experimentar expressões regulares, recomendamos o site <a href="https://regex101.com/">Expressões regulares 101</a>. Select a FUNÇÃO ECMAScript (JavaScript) no painel esquerdo.</li> 
      </ul> 
     </div> </td> 
   </tr> 

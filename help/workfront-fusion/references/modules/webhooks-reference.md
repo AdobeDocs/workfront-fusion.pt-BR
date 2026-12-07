@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1322'
+source-wordcount: '1355'
 ht-degree: 9%
 ---
 # Acionadores instantâneos (webhooks)
@@ -108,7 +108,7 @@ Ao configurar um acionador instantâneo, você será solicitado a selecionar qua
 
 ![Configuração de agendamento](assets/schedule-setting.png)
 
-Selecione `Immediately` para executar o cenário imediatamente quando o Workfront Fusion receber novos eventos do serviço. Esses eventos são enviados imediatamente para uma fila e processados no cenário, um de cada vez, na mesma ordem em que os dados são recebidos.
+Select `Immediately` para executar o cenário imediatamente quando o Workfront Fusion receber novos eventos do serviço. Esses eventos são enviados imediatamente para uma fila e processados no cenário, um de cada vez, na mesma ordem em que os dados são recebidos.
 
 Quando o cenário é executado, a quantidade total de eventos pendentes em espera na fila é contada e o cenário executa quantos ciclos houver de eventos pendentes, processando um evento por ciclo.
 
@@ -177,6 +177,8 @@ Os webhooks desativados são excluídos e não registrados automaticamente se n�
 ## Webhooks personalizados
 
 Você pode criar seus próprios webhooks. Para obter mais informações, consulte [Webhooks](/help/workfront-fusion/references/apps-and-modules/universal-connectors/webhooks-updated.md).
+
+Para obter informações sobre como chamar um webhook personalizado em um cenário filho e se o cenário pai aguarda uma resposta, consulte [Chamar um cenário filho com HTTP](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#call-a-child-scenario-with-http) no artigo Acelerar cenários.
 
 ## Recursos
 

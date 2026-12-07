@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1366'
-ht-degree: 8%
+source-wordcount: '1394'
+ht-degree: 7%
 ---
 # Criar e gerenciar armazenamentos de dados
 
@@ -40,6 +40,8 @@ Para obter informações sobre como usar os módulos de repositório de dados, c
 Para obter uma introdução em vídeo aos armazenamentos de dados no Workfront Fusion, consulte:
 
 * [Armazenamentos de dados](https://video.tv.adobe.com/v/3427029/){target=_blank}
+
+Para obter um exemplo de uso de um armazenamento de dados para processar registros em uma ordem razoável, consulte [Fila razoável em um armazenamento de dados](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#fair-queue-in-a-data-store) no artigo Cenários de aceleração.
 
 ## Requisitos de acesso
 
@@ -72,7 +74,7 @@ Para obter mais detalhes sobre as informações contidas nesta tabela, consulte 
 
 ## Espaço de dados disponível
 
-Se sua organização estiver no novo modelo de plano do Workfront (pacotes Select, Prime e Ultimate), o plano de sua organização afetará o tamanho e o número de armazenamentos de dados disponíveis na instância do Fusion.
+Se sua organização estiver no novo modelo de plano do Workfront (pacotes do Select, Prime e Ultimate), o plano de sua organização afetará o tamanho e o número de armazenamentos de dados disponíveis na instância do Fusion.
 
 ### plano do Ultimate
 
@@ -81,9 +83,9 @@ As instâncias do Fusion no pacote do Ultimate recebem:
 * 100 MB de espaço
 * 50 armazenamentos de dados
 
-### Planos Select e Prime
+### Planos do Select e do Prime
 
-As instâncias do Fusion nos pacotes Select ou Prime recebem:—>
+As instâncias do Fusion nos pacotes do Select ou Prime recebem:—>
 
 * 100 MB para as primeiras operações de 500K.
 
@@ -127,7 +129,7 @@ Antes de usar um armazenamento de dados em um módulo, você deve criar o armaze
       <td> <p>[!UICONTROL Estrutura de Dados]</p> </td> 
       <td> <p>Uma estrutura de dados é uma lista das colunas de uma tabela. Essa lista indica o nome da coluna e o tipo de dados.</p> <p>Siga um destes procedimentos:</p> 
        <ul> 
-        <li><b>Selecionar uma estrutura de dados que já foi criada</b></li> 
+        <li><b>Select uma estrutura de dados que já foi criada</b></li> 
         <li><b>Adicionar uma nova estrutura de dados</b> <p>Clique em <strong>[!UICONTROL Adicionar]</strong> para criar uma nova estrutura de dados.</p> <p>Para obter mais informações, consulte a seção <a href="#set-up-the-data-structure" class="MCXref xref">Configurar a estrutura de dados</a> neste artigo.</p> </li> 
         <li style="font-weight: bold;"> <p>Deixe o campo vazio</p> <p style="font-weight: normal;">Se você não selecionar ou adicionar uma estrutura de dados, o banco de dados conterá apenas a chave primária. Esse tipo de banco de dados é útil se você quiser salvar somente as chaves e estiver interessado em saber apenas se uma chave específica existe ou não no banco de dados.</p> </li> 
        </ul> </td> 
