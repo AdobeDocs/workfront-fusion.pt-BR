@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 063bff9a3ad5c48880372903d6cb6ec52d20b8e6
+source-git-commit: 1ad20e8fdb8f3c368426f57edb5bce7562e2ae8f
 workflow-type: tm+mt
-source-wordcount: '1724'
+source-wordcount: '1977'
 ht-degree: 2%
 ---
 # Exibir o painel de Insights de uma organização
@@ -82,6 +82,21 @@ Este gráfico de rosca mostra quais conectores executam a maioria das operaçõe
 Esta lista classificada mostra as equipes que executaram mais operações na última semana, mês ou ano, com a parte de cada equipe do total. Para filtrar os outros widgets por uma equipe, incluindo o widget **Filas de webhook**, clique na equipe.
 * **Principais cenários por operações**
 Este gráfico permite exibir quais cenários estão usando mais operações. Você pode selecionar equipes específicas ou exibir dados do último dia, semana ou mês.
+* **Armazenamento de dados**
+Este widget mostra o quão cheios os armazenamentos de dados de sua equipe estão, para que você possa detectar uma loja que está prestes a ficar sem espaço.
+
+  * O widget lista os armazenamentos de dados da equipe selecionada, o maior primeiro, com os vazios por último. Cada linha mostra o nome do armazenamento. Para abrir a loja, clique no nome.
+  * Cada barra mostra quanto da própria capacidade do armazenamento é usada, rotulada `size / max size`. A cor da barra mostra o quão cheia está a loja:
+
+    * Azul: A loja está em um nível normal.
+    * Laranja, com uma medalha **[!UICONTROL Alta]**: o armazenamento está em 50% ou mais de sua capacidade.
+    * Vermelho, com um selo **[!UICONTROL Limite próximo]**: o armazenamento está em 80% ou mais de sua capacidade.
+
+  * O canto superior direito do widget mostra quanto armazenamento a equipe alocou em todos os seus armazenamentos de dados, em comparação com o limite de armazenamento da equipe. Por exemplo, &quot;70 MB de 500 MB alocados&quot;. Se a equipe não tiver limite, o widget mostrará apenas a quantidade alocada, por exemplo &quot;70 MB alocados&quot;.
+  * O widget mostra os armazenamentos de dados de uma equipe por vez. Para escolher a equipe, use o seletor de equipes no cabeçalho Recursos. Quando você clica em uma equipe no widget **Operações por equipe**, essa equipe também é selecionada neste widget.
+  * A lista carrega mais armazenamentos de dados à medida que você rola a tela. Se a equipe não tiver armazenamentos de dados, o widget exibirá &quot;Ainda não há armazenamentos de dados&quot;. Se não for possível carregar o widget, ele exibirá &quot;Não foi possível carregar o armazenamento do armazenamento de dados&quot;. Para atualizar o widget, clique em **[!UICONTROL Atualizar]**.
+
+  <!-- BECKY CHECK ME: The request refers to "the team picker in the Resources header", but this article does not describe a Resources section or header. Confirm the exact name and location of that header and picker in the live UI. Also confirm whether the Refresh button in the request is the widget's own Refresh button or the page-level Refresh button described under "Refresh the Insights dashboard", and whether "the top-right corner" is the top-right corner of the widget. -->
 
 >[!NOTE]
 >
