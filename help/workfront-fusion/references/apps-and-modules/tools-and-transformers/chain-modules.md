@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '913'
+source-wordcount: '930'
 ht-degree: 10%
 ---
 # Módulos de cadeia
@@ -98,11 +98,11 @@ Esse módulo está localizado no cenário principal. Os campos refletem a estrut
 >
 > Revise o seguinte antes de configurar esse módulo em um cenário de produção:
 >
-> * **Não habilitar o CTL (Gatilho de Confirmação Último)** neste cenário quando a opção Acionar e Ignorar estiver desabilitada. A lista de certificados confiáveis repetirá o cenário quando suspender a espera por uma resposta secundária, criando um loop de repetição não vinculado.
+> * **Não habilitar o gatilho de Confirmação por último** neste cenário quando a opção Acionar e Ignorar estiver desabilitada. O último acionador de confirmação tentará novamente o cenário quando suspender a espera por uma resposta secundária, criando um loop de repetição não vinculado.
 > * **Tenha cuidado ao colocar este módulo dentro de um iterador.** O envio de um cenário filho para cada item em um iterador grande cria uma carga de plataforma significativa. Considere embutir a lógica do cenário filho ou realizar pesquisas compartilhadas de pré-computação fora do iterador.
 > * **Disparar e Esquecer** significa que o pai não tem visibilidade sobre se o filho foi executado ou bem-sucedido. Use somente quando as falhas secundárias forem monitoradas independentemente.
 >
-> Para obter orientações completas sobre design, consulte [Cadear vários cenários](https://experienceleague.adobe.com/pt-br/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios).
+> Para obter orientações completas sobre design, consulte [Cadear vários cenários](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios).
 
 >[!NOTE]
 >
@@ -122,6 +122,8 @@ Para configurar o módulo Chamar um cenário filho
 
 1. Insira ou mapeie as informações a serem passadas para o cenário filho no módulo Chamar um cenário filho.
 1. (Condicional) Se desejar que o cenário pai continue sua execução sem esperar uma resposta do cenário filho, habilite a opção **Acionar e Ignorar**.
+
+   Para obter mais informações, consulte [Cadeia: aguardar ou acionar e esquecer](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#chain-wait-or-fire-and-forget) no artigo Acelerar cenários.
 1. Clique em **OK** para salvar o módulo.
 
 >[!NOTE]

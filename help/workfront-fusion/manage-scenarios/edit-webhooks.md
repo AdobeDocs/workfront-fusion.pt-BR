@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '302'
-ht-degree: 4%
+source-wordcount: '379'
+ht-degree: 3%
 ---
 # Editar webhooks
 
@@ -56,3 +56,11 @@ Os webhooks podem ser editados somente para os seguintes conectores:
 1. No banner azul na parte inferior da tela, clique em **Editar**.
 1. Faça as edições desejadas no webhook.
 1. Clique em **Salvar** para salvar o webhook e retornar à lista de Webhooks.
+
+## Definir a prioridade de um webhook
+
+Todos os cenários em um pool de trabalhadores compartilham uma fila. Quando muitos cenários competem por trabalhadores, as mensagens de um webhook com uma prioridade mais alta são processadas primeiro. Uma execução que já está em andamento não é interrompida.
+
+Você definiu a prioridade de um webhook na coluna **Prioridade** na página **Webhooks**. Administradores de equipe, administradores de organização e proprietários de organização podem alterar a prioridade de um webhook.
+
+Para obter mais informações, consulte [Prioridade do Webhook](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#webhook-priority) no artigo Cenários de aceleração.

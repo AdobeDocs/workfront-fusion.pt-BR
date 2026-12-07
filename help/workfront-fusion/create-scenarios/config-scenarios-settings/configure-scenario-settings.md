@@ -12,9 +12,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1950'
+source-wordcount: '2005'
 ht-degree: 4%
 ---
 # Definir configurações do cenário
@@ -102,6 +102,8 @@ Quando o processamento sequencial está ativado, as execuções paralelas do cen
 >[!NOTE]
 >
 >Haverá atrasos de processamento automático, pois cada carga será processada antes que a próxima seja iniciada.
+
+O processamento sequencial limita um cenário a um trabalhador de cada vez, o que pode atrasá-lo. Para obter mais informações, consulte [Processamento sequencial](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-processing) no artigo Cenários de aceleração.
 
 **Execuções Incompletas**: se a opção &quot;Execuções Incompletas&quot; também estiver habilitada, caso ocorra um erro durante a execução de um cenário, ele será pausado. Uma das situações a seguir ocorre:
 
@@ -213,6 +215,8 @@ Você pode ver os ciclos já executados na área Histórico da página Detalhes 
 Para obter mais informações sobre esta página, consulte [Detalhes do cenário](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-details.md).
 
 >[!ENDSHADEBOX]
+
+Para obter informações sobre como usar o Número máximo de ciclos com processamento sequencial para controlar a velocidade de execução de um cenário, consulte [Lote sequencial](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-batching) no artigo Acelerar cenários.
 
 ### Número de erros consecutivos
 
