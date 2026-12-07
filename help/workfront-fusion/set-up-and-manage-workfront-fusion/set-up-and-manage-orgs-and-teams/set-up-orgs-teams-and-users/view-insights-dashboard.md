@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: ddba13c9b0e8ad8eafd2bb4a44efcbd741f99a00
+source-git-commit: 063bff9a3ad5c48880372903d6cb6ec52d20b8e6
 workflow-type: tm+mt
-source-wordcount: '1505'
+source-wordcount: '1724'
 ht-degree: 2%
 ---
 # Exibir o painel de Insights de uma organização
@@ -63,10 +63,15 @@ Para obter mais detalhes sobre as informações desta tabela, consulte [Requisit
 
 -->
 
-No painel do Fusion Insights, é possível ver as seguintes métricas.
+No painel do Fusion Insights, é possível ver as métricas nas seguintes áreas.
+
+### Logs de execuções com falha
 
 * **Logs de Execuções com Falha**
 Essa tabela lista cada execução de cenário de falha ou aviso em sua organização para que você possa encontrar e solucionar problemas sem sair do painel.
+
+### Operações
+
 * **Operações da Organização**
 Este gráfico permite exibir o número de operações usadas em sua organização. Você pode selecionar equipes ou cenários específicos e exibir operações na última semana, mês ou ano.
 * **Operações por Conector**
@@ -74,13 +79,32 @@ Este gráfico de rosca mostra quais conectores executam a maioria das operaçõe
 
   Para ver os detalhes de um conector, passe o mouse sobre a seção do gráfico. Uma janela mostra o nome do conector, o número de operações e sua participação no total de operações.
 * **Operações por equipe**
-Esta lista classificada mostra as equipes que executaram mais operações na última semana, mês ou ano, com a parte de cada equipe do total. Para filtrar os outros widgets de um grupo, clique no grupo.
+Esta lista classificada mostra as equipes que executaram mais operações na última semana, mês ou ano, com a parte de cada equipe do total. Para filtrar os outros widgets por uma equipe, incluindo o widget **Filas de webhook**, clique na equipe.
 * **Principais cenários por operações**
 Este gráfico permite exibir quais cenários estão usando mais operações. Você pode selecionar equipes específicas ou exibir dados do último dia, semana ou mês.
 
 >[!NOTE]
 >
 >O período selecionado na parte superior das seções Operações se aplica a todas as métricas dessa seção.
+
+### Recursos
+
+>[!NOTE]
+>
+>O widget mostra os webhooks de uma equipe por vez. Para escolher a equipe, use o seletor de equipes no cabeçalho Recursos. Quando você clica em uma equipe no widget **Operações por equipe**, essa equipe também é selecionada neste widget.
+
+* **Filas de Webhook**
+Este widget mostra quais dos seus webhooks têm eventos aguardando para serem processados, para que você possa detectar uma lista de pendências antes que os eventos sejam atrasados ou perdidos.
+
+  * O widget lista somente os webhooks que têm uma fila, maior primeiro. Cada linha mostra o nome do cenário, com o nome do webhook abaixo. Para abrir o cenário ou webhook, clique no nome.
+  * Cada barra mostra o compartilhamento da fila do limite da sua organização, rotulado como `queued / limit – percent`. A cor da barra mostra o quão cheia está a fila:
+
+    * Azul: a fila está em um nível normal.
+    * Laranja, com um emblema **[!UICONTROL Alto]**: a fila está em 50% ou mais do limite.
+    * Vermelho, com um selo **[!UICONTROL Limite próximo]**: a fila está em 80% ou mais do limite.
+
+  * Um símbolo **[!UICONTROL Desabilitado]** significa que os eventos estão aguardando, mas nada os está processando.
+  * A lista carrega mais webhooks à medida que você rolar. Se nenhum evento estiver aguardando, o widget exibirá &quot;Nenhum evento na fila&quot;. Se o widget não puder ser carregado, ele exibirá &quot;Não foi possível carregar as filas de webhook&quot;.
 
 <!--
 
@@ -165,7 +189,7 @@ Se você remover todos os widgets, a página exibirá a mensagem &quot;Nenhum wi
 
 ## Atualizar o painel de Insights
 
-Para recarregar os dados de cada widget, clique em **[!UICONTROL Atualizar]** ao lado de **[!UICONTROL Personalizar]**.
+Para recarregar os dados de cada widget, clique no ícone **[!UICONTROL Atualizar]** ![Atualizar ícone](assets/refresh-icon.png) ao lado de **[!UICONTROL Personalizar]**.
 
 * Cada widget mantém seus filtros.
 * O botão **[!UICONTROL Atualizar]** mostra um estado pendente até que todos os widgets terminem de ser carregados.
