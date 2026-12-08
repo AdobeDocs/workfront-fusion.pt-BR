@@ -63,7 +63,7 @@ Depois de criar uma sequência de módulos vinculando dois ou mais deles, cada m
 Para atribuir itens de saída aos campos de entrada de um módulo:
 
 1. Clique na guia **[!UICONTROL Cenários]** no painel esquerdo.
-1. Selecione o cenário em que deseja mapear dados.
+1. Select o cenário em que você deseja mapear dados.
 1. Clique em qualquer lugar no cenário para entrar no editor de cenários.
 1. Clique no módulo que deve processar a saída dos módulos anteriores.
 1. No painel Configurações do módulo que é exibido, clique em um campo onde você deseja usar o valor de um item emitido de um módulo anterior.

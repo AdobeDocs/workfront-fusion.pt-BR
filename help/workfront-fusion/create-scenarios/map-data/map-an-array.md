@@ -66,7 +66,7 @@ Para obter mais detalhes sobre as informações contidas nesta tabela, consulte 
 ## Mapear uma matriz inteira
 
 1. Clique na guia **[!UICONTROL Cenários]** no painel esquerdo.
-1. Selecione o cenário no qual deseja mapear uma matriz.
+1. Select o cenário no qual você deseja mapear um storage.
 1. Clique em qualquer lugar no cenário para entrar no editor de cenários.
 1. No módulo para o qual deseja mapear a matriz, clique no campo onde deseja mapear a matriz. Este é o campo para o qual a matriz está mapeada.
 

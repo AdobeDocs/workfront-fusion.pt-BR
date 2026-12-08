@@ -106,7 +106,7 @@ Recupera os elementos desejados do código HTML.
   </tr> 
   <tr> 
    <td>[!UICONTROL Tipo de elemento]</td> 
-   <td> <p> Selecione o tipo de elemento que deseja recuperar do código HTML. </p> 
+   <td> <p> O Select exibe o tipo de elemento que você deseja recuperar do código HTML. </p> 
     <ul> 
      <li>[!UICONTROL Imagem]</li> 
      <li>[!UICONTROL Link]</li> 
@@ -134,7 +134,7 @@ Analisa os elementos do texto com base no padrão fornecido.
   </tr> 
   <tr> 
    <td>[!UICONTROL Padrão]</td> 
-   <td> <p>Selecione o padrão que reflete os elementos que você deseja analisar do texto.</p> <p>Para inserir expressões regulares personalizadas, selecione Personalizado na lista e, em seguida, insira a expressão personalizada no campo Regex personalizado.</td> 
+   <td> <p>Select o padrão que reflete os elementos que você deseja analisar a partir do texto.</p> <p>Para inserir expressões regulares personalizadas, selecione Personalizado na lista e, em seguida, insira a expressão personalizada no campo Regex personalizado.</td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL Ignorar Ocorrências Duplicadas]</td> 
@@ -155,7 +155,7 @@ Analisa os elementos do texto com base no padrão fornecido.
   </tr> 
   <tr> 
    <td>[!UICONTROL Quebra de linha] </td> 
-   <td> <p>Selecione o tipo de nova linha (quebra de linha).</p> </td> 
+   <td> <p>Select o tipo de nova linha (quebra de linha).</p> </td> 
   </tr> 
   <tr> 
    <td> <p>[!UICONTROL Cabeçalhos em maiúsculas]</p> </td> 
@@ -174,7 +174,7 @@ Uma discussão de expressões regulares está fora do escopo deste artigo. Recom
 
 * Para obter a lista completa de metacaracteres, consulte [Expressões regulares](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) em documentos da Web do MDN.
 * Para um tutorial sobre como criar expressões regulares, recomendamos [RegexOne](https://regexone.com/).
-* Para experimentar expressões regulares, recomendamos o site [Expressões regulares 101](https://regex101.com/). Selecione a VARIÁVEL ECMAScript (JavaScript) no painel esquerdo.
+* Para experimentar expressões regulares, recomendamos o site [Expressões regulares 101](https://regex101.com/). Select a FUNÇÃO ECMAScript (JavaScript) no painel esquerdo.
 
 <table style="table-layout:auto"> 
  <col> 
