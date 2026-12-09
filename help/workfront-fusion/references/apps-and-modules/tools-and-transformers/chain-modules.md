@@ -11,20 +11,12 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 10%
+source-wordcount: '858'
+ht-degree: 11%
 ---
 # Módulos de cadeia
-
->[!IMPORTANT]
->
->Esse recurso está no Beta e não é recomendado para fluxos de trabalho de produção de missão crítica. Como um recurso do Beta, o comportamento pode mudar e os casos de borda podem não ser totalmente tratados.
->
->Para integrações estáveis, considere acionar um segundo cenário por meio de um webhook usando um módulo de Solicitação HTTP — esse padrão usa primitivos totalmente compatíveis e fornece a cada cenário um controle de execução independente.
->
->Se você optar por usar cenários encadeados, revise [Vários cenários encadeados](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md) para obter orientação sobre design.
 
 Usando os módulos de Cadeia, você pode conectar um cenário a outro.
 

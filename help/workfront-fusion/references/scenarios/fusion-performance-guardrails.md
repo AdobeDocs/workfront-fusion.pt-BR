@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '1445'
-ht-degree: 72%
+source-wordcount: '1366'
+ht-degree: 76%
 ---
 # Medidas de proteção do desempenho do Fusion
 
@@ -44,14 +44,6 @@ A automação do trabalho requer processamento rápido, por isso o Adobe Workfro
 
 * Embora não haja limite para o número de módulos em um cenário, cenários com mais de 150 módulos afetam negativamente o desempenho do sistema Workfront Fusion. Por esse motivo, não recomendamos criar cenários com mais de 150 módulos.
 * Os nomes de cenários não podem ter mais de 120 caracteres.
-
-## Cenários encadeados
-
-* A funcionalidade de encadeamento de cenários está no Beta e não é recomendada para workflows de missão crítica. Como um recurso do Beta, o comportamento pode mudar e os casos de borda podem não ser totalmente tratados.
-
-  Para integrações estáveis, considere acionar um segundo cenário por meio de um webhook usando um módulo de Solicitação HTTP. Este padrão usa primitivos totalmente suportados e fornece a cada cenário um controle de execução independente.
-
-  Se você optar por usar cenários encadeados, reveja a orientação e as restrições de design no artigo [Cadear vários cenários juntos](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md).
 
 ## Operações
 
