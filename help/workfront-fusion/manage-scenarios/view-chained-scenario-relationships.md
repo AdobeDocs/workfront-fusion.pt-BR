@@ -10,20 +10,12 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: cc160f0e8c2465b4f102b6d1755088335b2a9fe5
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '554'
-ht-degree: 16%
+source-wordcount: '482'
+ht-degree: 18%
 ---
 # Exibir e gerenciar relacionamentos de cenário encadeados
-
->[!IMPORTANT]
->
->Esse recurso está no Beta e não é recomendado para fluxos de trabalho de produção de missão crítica. Como um recurso do Beta, o comportamento pode mudar e os casos de borda podem não ser totalmente tratados.
->
->Para integrações estáveis, considere acionar um segundo cenário por meio de um webhook usando um módulo de Solicitação HTTP — esse padrão usa primitivos totalmente compatíveis e fornece a cada cenário um controle de execução independente.
->
->Se você optar por usar cenários encadeados, revise [Vários cenários encadeados](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md) para obter orientação sobre design.
 
 Você pode criar um mapa dos relacionamentos entre cenários pai e filho. Você também pode usar o mapa para saltar para diferentes cenários na cadeia.
 
