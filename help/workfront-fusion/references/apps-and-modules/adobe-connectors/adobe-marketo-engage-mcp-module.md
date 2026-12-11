@@ -101,7 +101,7 @@ Você pode criar uma conexão com sua instância do Marketo diretamente de dentr
       <tr>
         <td role="rowheader">[!UICONTROL Environment]</td>
         <td>
-          <p>Selecione se você está se conectando a um ambiente de produção ou não produção.</p>
+          <p>O Select especifica se você está se conectando a um ambiente de produção ou não.</p>
         </td>
       </tr>
       <tr>
@@ -164,9 +164,9 @@ Esse módulo de ação envia uma instrução em inglês simples para o servidor 
    <td><p>Por padrão, esse módulo processa seu prompt usando o próprio serviço de IA da Adobe e você não precisa selecionar uma chave.</p><p>Para usar seu próprio provedor de IA, selecione uma chave LLM existente ou crie uma nova clicando em <b>Adicionar</b> e inserindo as seguintes informações:</p>
     <ul>
      <li><b>Nome da chave</b>: insira um nome para a nova chave.</li>
-     <li><b>LLM</b>: selecione o modelo de idioma grande ao qual esta chave está associada. Os provedores compatíveis são OpenAI, Anthropic Claude e Amazon Bedrock.</li>
+     <li><b>LLM</b>: Select o modelo de idioma grande ao qual esta chave está associada. Os provedores compatíveis são OpenAI, Anthropic Claude e Amazon Bedrock.</li>
      <li><b>Chave</b>: insira ou mapeie sua chave de API para o provedor selecionado.</li>
-     <li><b>Modelo</b>: selecione o modelo LLM que a chave usará.</li>
+     <li><b>Modelo</b>: Select o modelo LLM que a chave usará.</li>
      <li><b>Outros campos</b>: insira valores para quaisquer outros campos exigidos pelo seu LLM.</li>
     </ul>
    </td>
@@ -243,6 +243,6 @@ Você pode usar prompts como os seguintes:
 ## Reference links used while compiling this
 
 * Adobe Marketo Engage MCP server (developer documentation):
-  https://experienceleague.adobe.com/pt-br/docs/marketo-developer/marketo/mcp-server
+  https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/mcp-server
 
   -->

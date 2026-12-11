@@ -78,7 +78,7 @@ Esse módulo gera um JWT com base no algoritmo selecionado.
  <tbody> 
   <tr> 
    <td role="rowheader">[!UICONTROL Algoritmo]</td> 
-   <td> <p>Selecione o algoritmo com o qual deseja gerar o JWT.</p> <ul>
+   <td> <p>O algoritmo do Select com o qual você deseja gerar o JWT.</p> <ul>
    <li><b>HS256</b>: HMAC usando algoritmo de hash SHA-256</li>
    <li><b>HS384</b>: HMAC usando algoritmo de hash SHA-384</li>
    <li><b>HS512</b>: HMAC usando algoritmo de hash SHA-512</li>
