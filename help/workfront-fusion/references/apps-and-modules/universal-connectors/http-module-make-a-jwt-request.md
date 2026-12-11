@@ -94,7 +94,7 @@ O módulo requer uma conexão JWT. A conexão armazena o material de assinatura 
      <tr>
       <td role="rowheader"><p>Algoritmo</p></td>
       <td>
-       <p>Selecione o algoritmo de assinatura para a conexão.</p>
+       <p>O Select usa o algoritmo de assinatura para a conexão.</p>
        <ul>
         <li><code>HS256</code></li>
         <li><code>HS384</code></li>
@@ -140,7 +140,7 @@ Ao configurar o módulo [!UICONTROL HTTP] > [!UICONTROL Fazer uma solicitação 
  <tbody>
   <tr>
    <td role="rowheader"><p>[!UICONTROL Connection]</p></td>
-   <td><p>Selecione uma conexão JWT existente ou crie uma nova.</p></td>
+   <td><p>Select uma conexão JWT existente ou crie uma nova.</p></td>
   </tr>
   <tr>
    <td role="rowheader"><p>[!UICONTROL URL]</p></td>
