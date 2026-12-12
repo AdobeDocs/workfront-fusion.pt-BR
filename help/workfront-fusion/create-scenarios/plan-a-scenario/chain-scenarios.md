@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
+source-git-commit: d42b8322e18353d4e0e8313b112880e36e29ab1b
 workflow-type: tm+mt
-source-wordcount: '1701'
+source-wordcount: '1652'
 ht-degree: 9%
 ---
 # Encadear vários cenários juntos
@@ -115,10 +115,6 @@ Ao encadear cenários, siga estas práticas para evitar recursão:
 ### Use o tratamento de erros para garantir uma resposta
 
 Como o cenário pai está aguardando uma resposta do cenário filho antes de poder continuar, você deve garantir que o cenário filho seja criado para que ele forneça uma resposta mesmo se encontrar um erro.
-
-### Não use a configuração &quot;Confirmar Acionador Último (CTL)&quot;
-
-Não recomendamos usar a configuração de cenário &quot;Confirmar acionador por último (CTL)&quot; com cenários encadeados. Se você precisar de comportamento de repetição em um cenário que usa encadeamento, implemente-o explicitamente usando uma rota de tratamento de erros com uma contagem máxima de repetição definida.
 
 ### Limitar profundidade de aninhamento
 
