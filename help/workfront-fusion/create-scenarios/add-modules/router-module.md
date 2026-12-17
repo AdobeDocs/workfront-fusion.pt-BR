@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: cc160f0e8c2465b4f102b6d1755088335b2a9fe5
+source-git-commit: 4b14a6cb125a94f7ba571202caf3004cd28b32f0
 workflow-type: tm+mt
-source-wordcount: '1869'
+source-wordcount: '1882'
 ht-degree: 6%
 ---
 # Adicionar um módulo Roteador e configurar rotas
@@ -65,7 +65,7 @@ Você deve adicionar um módulo de roteador antes de configurar rotas.
 ### Adicionar um módulo de roteador a um cenário na nova experiência (Recomendado)
 
 1. Clique na guia **[!UICONTROL Cenários]** no painel esquerdo.
-1. Selecione o cenário em que deseja adicionar um roteador.
+1. Select o cenário em que você deseja adicionar um roteador.
 1. Clique em qualquer lugar no cenário para entrar no editor de cenários.
 1. Passe o mouse sobre a borda direita do módulo após o qual deseja adicionar o roteador, em seguida, clique em **[!UICONTROL Adicionar outro módulo]** quando ele aparecer. Na lista que abre, selecione a categoria **[!UICONTROL Integrada]** e selecione **[!UICONTROL Controle de Fluxo]** > **[!UICONTROL Roteador]**.
 
@@ -99,7 +99,7 @@ Você deve adicionar um módulo de roteador antes de configurar rotas.
 ### Adicione um módulo de Roteador a um cenário na experiência clássica
 
 1. Clique na guia **[!UICONTROL Cenários]** no painel esquerdo.
-1. Selecione o cenário em que deseja adicionar um roteador.
+1. Select o cenário em que você deseja adicionar um roteador.
 1. Clique em qualquer lugar no cenário para entrar no editor de cenários.
 1. No editor de cenários, clique na alça direita do módulo após o qual deseja adicionar o roteador e selecione **[!UICONTROL Controle de Fluxo]** > **Roteador** na lista de módulos a serem exibidos.
 
@@ -148,7 +148,7 @@ Roteadores com filtros exibem o ícone de filtro ![Ícone de filtro](assets/fusi
 ### Adicionar um filtro a uma rota na nova experiência (Recomendado)
 
 1. Clique na guia **[!UICONTROL Cenários]** no painel esquerdo.
-1. Selecione o cenário ao qual deseja adicionar um filtro.
+1. Select o cenário em que deseja adicionar um filtro.
 1. Clique em qualquer lugar no cenário para entrar no editor de cenários.
 1. Clique com o botão esquerdo do mouse no caminho em que deseja definir um filtro. Esse é o caminho entre o módulo do roteador e o primeiro módulo da rota.
 
@@ -169,10 +169,10 @@ Roteadores com filtros exibem o ícone de filtro ![Ícone de filtro](assets/fusi
 ### Adicionar um filtro a uma rota na experiência clássica
 
 1. Clique na guia **[!UICONTROL Cenários]** no painel esquerdo.
-1. Selecione o cenário ao qual deseja adicionar um filtro.
+1. Select o cenário em que deseja adicionar um filtro.
 1. Clique em qualquer lugar no cenário para entrar no editor de cenários.
 1. Clique na chave inglesa ![Wrench](assets/wrench-icon.png) no caminho em que deseja definir um filtro. Esse é o caminho entre o módulo do roteador e o primeiro módulo da rota.
-1. Selecione **Configurar um filtro.**
+1. Select **Configurar um filtro.**
 1. No campo de rótulo do painel que é exibido, adicione um rótulo. Esse rótulo é exibido no cenário.
 1. Configurar condições de filtro.
 
@@ -197,7 +197,7 @@ Você pode ativar uma rota de fallback no painel de filtro.
 ### Configurar uma rota de fallback na nova experiência (recomendado)
 
 1. Clique na guia **[!UICONTROL Cenários]** no painel esquerdo.
-1. Selecione o cenário em que deseja adicionar uma rota de fallback.
+1. Select o cenário em que você deseja adicionar uma rota de fallback.
 1. Clique em qualquer lugar no cenário para entrar no editor de cenários.
 1. Clique com o botão esquerdo do mouse no caminho em que deseja definir um filtro. Esse é o caminho entre o módulo do roteador e o primeiro módulo da rota.
 
@@ -215,10 +215,10 @@ O rótulo da rota de fallback exibe **Fallback** em verde.
 ### Configurar uma rota de fallback na experiência clássica
 
 1. Clique na guia **[!UICONTROL Cenários]** no painel esquerdo.
-1. Selecione o cenário em que deseja adicionar uma rota de fallback.
+1. Select o cenário em que você deseja adicionar uma rota de fallback.
 1. Clique em qualquer lugar no cenário para entrar no editor de cenários.
 1. Clique na chave inglesa ![Wrench](assets/wrench-icon.png) no caminho em que deseja definir um filtro. Esse é o caminho entre o módulo do roteador e o primeiro módulo da rota.
-1. Selecione **Configurar um filtro.**
+1. Select **Configurar um filtro.**
 1. No campo de rótulo do painel que é exibido, adicione um rótulo. Esse rótulo é exibido no cenário.
 1. Ative a caixa de seleção de rota de fallback.
 
@@ -247,7 +247,7 @@ O roteador dobrado mostra quantas rotas e módulos estão ocultos, incluindo a s
 
 Dobrar um roteador não remove nem desativa nada. A pesquisa, a validação, o Live Trail e o histórico de execução expandem automaticamente um roteador dobrado quando precisam mostrar um módulo que está dentro dele.
 
-O estado dobrado é salvo com o cenário e funciona com desfazer e refazer. Quando você revisa uma execução de cenário, o cenário completo sempre é exibido.
+O estado dobrado é salvo apenas para você, de modo que não altera o cenário para outros usuários. Para obter mais informações, consulte [Seu próprio layout de um cenário](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-editor.md#your-own-layout-of-a-scenario).<!-- BECKY CHECK ME: The previous text said the folded state is saved with the scenario and works with undo and redo. The new handoff says folding is now saved only for the user and undo/redo do not apply to layout changes. Confirm the undo/redo part for folding. --> Quando você revisa uma execução de cenário, o cenário completo sempre é exibido.
 
 ## Exemplo: caso de uso `if/else`
 

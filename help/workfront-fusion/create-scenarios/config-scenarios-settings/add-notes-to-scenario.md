@@ -12,10 +12,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 4b14a6cb125a94f7ba571202caf3004cd28b32f0
 workflow-type: tm+mt
-source-wordcount: '256'
-ht-degree: 39%
+source-wordcount: '485'
+ht-degree: 21%
 ---
 # Adicionar notas a um cenário
 
@@ -52,6 +52,11 @@ Para obter mais detalhes sobre as informações contidas nesta tabela, consulte 
 
 ## Adicionar observações
 
+* [Adicionar uma observação a um módulo](#add-a-note-to-a-module)
+* [Adicione uma observação em qualquer lugar na tela na nova experiência do](#add-a-note-anywhere-on-the-canvas-in-the-new-experience)
+
+### Adicionar uma observação a um módulo
+
 1. Clique com o botão direito do mouse em um módulo Workfront e em **[!UICONTROL Adicionar uma observação]**.
 1. Na nota exibida, clique no ícone Editar ![ícone Editar](assets/edit-note.png).
 1. Digite o texto da nota.
@@ -65,3 +70,23 @@ Para obter mais detalhes sobre as informações contidas nesta tabela, consulte 
    Quando as anotações são abertas, um círculo é exibido ao redor do ícone Anotações.
 
    ![Ícone de anotações com círculo](assets/notes-icon-with-circle.png)
+
+### Adicione uma observação em qualquer lugar na tela na nova experiência do
+
+Na nova Designer de cenários, também é possível adicionar uma nota a um ponto vazio na tela.
+
+Para obter mais informações sobre o novo Scenario Designer, consulte [Usar o editor de cenários na nova experiência](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-editor.md#use-the-scenario-editor-in-the-new-experience-recommended) no artigo O editor de cenários.
+
+1. Clique em **[!UICONTROL Cenários]** no painel esquerdo.
+1. Localize o cenário desejado e clique no nome.
+1. Clique em qualquer lugar no cenário para entrar no editor de cenários.
+1. Clique com o botão direito do mouse em um ponto vazio na tela e clique em **[!UICONTROL Adicionar uma observação]**.
+1. Na nota exibida, clique no ícone Editar.
+1. Insira o texto da nota e clique fora dela. A nota é salva automaticamente.
+1. (Opcional) Para mover a nota, arraste-a para um novo local.
+1. (Opcional) Para alterar a nota, clique no ícone Editar e altere o texto.
+1. (Opcional) Para remover a nota, clique no X na nota.
+
+As notas são parte do cenário, portanto, todos que abrirem o cenário as verão. Para mostrar ou ocultar todas as anotações, clique no botão **[!UICONTROL Anotações]** na barra de ferramentas. Você ainda pode adicionar uma nota a um módulo clicando com o botão direito do mouse no módulo.
+
+A experiência clássica mantém notas que são adicionadas à tela, mas não as exibe.
