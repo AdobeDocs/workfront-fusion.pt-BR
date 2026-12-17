@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 759bfd6f1cf59e597053db18c69f4aa724f60049
+source-git-commit: 6baa067b8dd78044868c6fbb6a93365fb47cec84
 workflow-type: tm+mt
-source-wordcount: '549'
-ht-degree: 87%
+source-wordcount: '557'
+ht-degree: 86%
 ---
 # Referências de aplicativos do Fusion e seus módulos: índice do artigo
 
@@ -49,6 +49,7 @@ O Fusion oferece conectores para muitos dos produtos e serviços da Adobe.
 
 * [Módulo App Builder do Adobe](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-app-builder.md)
 * [Módulos do Adobe Acrobat Sign](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-sign-modules.md)
+* [Analisador em módulos do Acrobat](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/analyzer-in-acrobat-modules.md)
 * [Módulo do Adobe Authenticator](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-authenticator-modules.md)
 * [Módulos do Adobe Campaign](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-campaign-classic-connector.md)
 * [Módulos do Adobe Content Tagger](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/content-tagging-modules.md)
@@ -105,6 +106,7 @@ O Fusion oferece conectores para muitos aplicativos de terceiros.
 * [Módulos de Email](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/email-modules.md)
 * [Módulos do Figma](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/figma-modules.md)
 * [Módulos do Github](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/github.md)
+* [Módulos do Agente Copilot do GitHub](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/github-copilot-agent-modules.md)
 * [Módulos do GitLab](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/gitlab-modules.md)
 * [Módulos do Gmail](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/gmail-modules.md)
 * [Módulos do Google Calendar](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/google-calendar-modules.md)
