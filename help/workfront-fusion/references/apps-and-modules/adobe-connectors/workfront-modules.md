@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d3bb4ef202fd92ab7663ad5c2816c70e8bab6685
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '7773'
-ht-degree: 89%
+source-wordcount: '7943'
+ht-degree: 87%
 ---
 # Módulos do Adobe Workfront
 
@@ -82,15 +82,16 @@ Para obter mais detalhes sobre as informações contidas nesta tabela, consulte 
 
 +++
 
-## Conectar o Workfront ao Workfront Fusion
+## Criar e gerenciar conexões do Workfront {#connect-workfront-to-workfront-fusion}
 
-Você pode criar uma conexão com sua conta do Workfront diretamente de dentro de um módulo do Workfront Fusion.
+Você pode criar uma conexão com sua conta do Workfront diretamente de dentro de um módulo do Workfront Fusion. Você pode editar a conexão depois de criá-la.
 
 Novas conexões e conexões que você reautoriza, faça logon com sua conta da Adobe (logon no Adobe IMS ou na Experience Cloud). Eles não usam um aplicativo OAuth2 do Workfront.
 
 * [Conectar-se ao Workfront usando sua conta da Adobe](#connect-to-workfront-using-your-adobe-account)
 * [Reautorizar uma conexão existente](#reauthorize-an-existing-connection)
 * [Conectar-se ao Workfront usando uma conexão de servidor para servidor](#connect-to-workfront-using-a-server-to-server-connection)
+* [Editar uma conexão do Workfront](#edit-a-workfront-connection)
 
 ### Conectar-se ao Workfront usando sua conta da Adobe
 
@@ -211,6 +212,20 @@ Para autorizar novamente uma conexão, consulte [Gerenciar conexões](/help/work
 >
 >* As conexões do OAuth 2.0 com a API do Workfront não dependem mais das chaves de API.
 >* Para criar uma conexão com um ambiente de Sandbox do Workfront, crie um aplicativo OAuth2 nesse ambiente e use a ID do cliente e o segredo do cliente gerados por esse aplicativo em sua conexão.
+
+### Editar uma conexão do Workfront
+
+É possível alterar as configurações de uma conexão existente do Workfront sem criar uma nova conexão. Seus cenários continuam usando a mesma conexão.
+
+| Tipo de conexão | Campos que você pode editar | Como os novos valores são verificados |
+| --- | --- | --- |
+| autenticação do Adobe Workfront | Nome da instância, faixa da instância. Avançado: ID do cliente, Segredo do cliente, Escopos, Prefixo de host, IMS Lane | Abre uma janela de logon, na qual você faz logon no Adobe com as novas configurações. |
+| Servidor para servidor do Adobe Workfront | Nome da instância, Caminho da instância, ID do cliente, Segredo do cliente, Escopos. Avançado: Prefixo de host, IMS Lane | Solicita um novo token do Adobe IMS com os novos valores. Nenhuma janela de entrada é aberta. |
+| Autenticação do token de promessa (oauth) | ID do cliente, Segredo do cliente | Troca um novo token com os novos valores. Nenhuma janela de entrada é aberta. |
+
+A edição de uma conexão do Adobe Workfront também se aplica a todos os cenários do Workfront Planning que a utilizam.
+
+Para obter as etapas para editar uma conexão, consulte [Editar uma conexão](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection) no artigo Gerenciar conexões.
 
 ## Módulos do Workfront e seus campos
 
@@ -1069,7 +1084,7 @@ A Workfront lançou recentemente uma nova versão de seu serviço de assinatura 
 
 Para obter mais informações sobre a nova versão de assinatura do evento, consulte [Controle de versão de assinatura do evento](https://experienceleague.adobe.com/pt-br/docs/workfront/using/adobe-workfront-api/event-subscriptions/event-subs-versioning) na documentação do Workfront
 
-Para obter recursos sobre como preservar os cenários do Workfront Fusion durante a atualização da assinatura do evento, incluindo uma gravação de webinário, consulte [Preservação de seus cenários do Fusion durante a atualização da V2 de assinaturas do evento](https://experienceleaguecommunities.adobe.com/t5/workfront-discussions/event-follow-up-preserving-your-fusion-scenarios-during-the/td-p/754182?profile.language=pt).
+Para obter recursos sobre como preservar os cenários do Workfront Fusion durante a atualização da assinatura do evento, incluindo uma gravação de webinário, consulte [Preservação de seus cenários do Fusion durante a atualização da V2 de assinaturas do evento](https://experienceleaguecommunities.adobe.com/t5/workfront-discussions/event-follow-up-preserving-your-fusion-scenarios-during-the/td-p/754182).
 
 <table style="table-layout:auto">
  <col> 
@@ -2385,7 +2400,7 @@ Os filtros nas assinaturas de evento permitem garantir que seus cenários sejam 
 >
 >   Para obter mais informações sobre a nova versão de assinatura do evento, consulte [Controle de versão de assinatura do evento](https://experienceleague.adobe.com/pt-br/docs/workfront/using/adobe-workfront-api/event-subscriptions/event-subs-versioning) na documentação do Workfront
 >
->   Para obter recursos sobre como preservar os cenários do Workfront Fusion durante a atualização da assinatura do evento, incluindo uma gravação de webinário, consulte [Preservação de seus cenários do Fusion durante a atualização da V2 de assinaturas do evento](https://experienceleaguecommunities.adobe.com/t5/workfront-discussions/event-follow-up-preserving-your-fusion-scenarios-during-the/td-p/754182?profile.language=pt).
+>   Para obter recursos sobre como preservar os cenários do Workfront Fusion durante a atualização da assinatura do evento, incluindo uma gravação de webinário, consulte [Preservação de seus cenários do Fusion durante a atualização da V2 de assinaturas do evento](https://experienceleaguecommunities.adobe.com/t5/workfront-discussions/event-follow-up-preserving-your-fusion-scenarios-during-the/td-p/754182).
 
 O módulo [!UICONTROL Monitorar eventos] do Workfront aciona cenários com base em um webhook que cria uma assinatura de evento na API do Workfront. A assinatura do evento é um conjunto de dados que determina quais eventos são enviados para o webhook. Por exemplo, se você configurar um módulo [!UICONTROL Monitorar eventos] que esteja observando problemas, a assinatura do evento enviará somente eventos relacionados a problemas.
 

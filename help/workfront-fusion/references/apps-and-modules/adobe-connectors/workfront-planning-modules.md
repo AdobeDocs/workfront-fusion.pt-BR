@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '6779'
-ht-degree: 33%
+source-wordcount: '6923'
+ht-degree: 32%
 ---
 
 # Módulos do Planejamento do Adobe Workfront
@@ -82,14 +82,15 @@ O conector do Adobe Workfront Planning usa o seguinte:
  </tbody> 
  </table>
 
-## Conectar o Workfront Planning ao Workfront Fusion
+## Criar e gerenciar conexões do Workfront Planning {#connect-workfront-planning-to-workfront-fusion}
 
 O conector do Workfront Planning usa o OAuth 2.0 para se conectar ao Workfront Planning.
 
-Você pode criar uma conexão com sua conta do Workfront Planning diretamente de um módulo do Workfront Planning Fusion.
+Você pode criar uma conexão com sua conta do Workfront Planning diretamente de um módulo do Workfront Planning Fusion. Você pode editar a conexão depois de criá-la.
 
 * [Conectar-se ao Workfront Planning usando a ID do cliente e o segredo do cliente](#connect-to-workfront-planning-using-client-id-and-client-secret)
 * [Conectar-se ao Workfront Planning usando uma conexão Servidor a Servidor](#connect-to-workfront--planning-using-a-server-to-server-connection)
+* [Editar uma conexão do Workfront Planning](#edit-a-workfront-planning-connection)
 
 ### Conectar-se ao Workfront Planning usando a ID do cliente e o segredo do cliente
 
@@ -105,7 +106,7 @@ Você pode criar uma conexão com sua conta do Workfront Planning diretamente de
       <tr>
         <td role="rowheader">[!UICONTROL Connection type]</td>
         <td>
-          <p>Selecione a conexão <b>autenticação do Adobe Workfront</b>.</p>
+          <p>Select <b>conexão de autenticação do Adobe Workfront</b>.</p>
         </td>
       </tr>
       <tr>
@@ -205,6 +206,19 @@ Você pode criar uma conexão com sua conta do Workfront Planning diretamente de
 >* As conexões do OAuth 2.0 com a API do Workfront não dependem mais das chaves de API.
 >* Para criar uma conexão com um ambiente de Sandbox do Workfront, crie um aplicativo OAuth2 nesse ambiente e use a ID do cliente e o segredo do cliente gerados por esse aplicativo em sua conexão.
 
+### Editar uma conexão do Workfront Planning
+
+O Workfront Planning usa as conexões do Adobe Workfront, portanto, editar uma conexão do Adobe Workfront também se aplica a todos os cenários do Workfront Planning que a utilizam. Seus cenários continuam usando a mesma conexão.
+
+<!-- BECKY CHECK ME: The wiki says Workfront Planning uses the Adobe Workfront connections (Adobe Workfront auth and Server-to-Server), and does not list the Planning 'Client ID and Client secret' connection type. Confirm that Planning connections can be edited and which types. -->
+
+| Tipo de conexão | Campos que você pode editar | Como os novos valores são verificados |
+| --- | --- | --- |
+| autenticação do Adobe Workfront | Nome da instância, faixa da instância. Avançado: ID do cliente, Segredo do cliente, Escopos, Prefixo de host, IMS Lane | Abre uma janela de logon, na qual você faz logon no Adobe com as novas configurações. |
+| Servidor para servidor do Adobe Workfront | Nome da instância, Caminho da instância, ID do cliente, Segredo do cliente, Escopos. Avançado: Prefixo de host, IMS Lane | Solicita um novo token do Adobe IMS com os novos valores. Nenhuma janela de entrada é aberta. |
+
+Para obter as etapas para editar uma conexão, consulte [Editar uma conexão](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection) no artigo Gerenciar conexões.
+
 ## [!DNL Adobe Workfront Planning] módulos da versão 2 e seus campos
 
 >[!IMPORTANT]
@@ -260,7 +274,7 @@ Este módulo de ação cria um novo espaço de trabalho no Planning.
       <td role="rowheader">
         <p>Cor</p>
       </td>
-      <td>Selecione a cor que deseja usar para representar o novo tipo de registro</td> 
+      <td>Select a cor que você deseja usar para representar o novo tipo de registro</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -356,7 +370,7 @@ Este módulo de ação atualiza um novo espaço de trabalho no Planning.
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho que deseja atualizar.</td> 
+      <td>Select o espaço de trabalho que você deseja atualizar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -374,7 +388,7 @@ Este módulo de ação atualiza um novo espaço de trabalho no Planning.
       <td role="rowheader">
         <p>Cor</p>
       </td>
-      <td>Selecione a cor que deseja usar para representar o novo tipo de registro</td> 
+      <td>Select a cor que você deseja usar para representar o novo tipo de registro</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -398,7 +412,7 @@ Este módulo de ação atualiza um novo espaço de trabalho no Planning.
       <td role="rowheader">
         <p>Seções do tipo de registro &gt; Substituir</p>
       </td>
-      <td>Selecione se as seções existentes devem ser substituídas pelas do módulo. Se não, as seções do módulo serão adicionadas à lista de seções existente.</td> 
+      <td>Select se as seções existentes devem ser substituídas pelas do módulo. Se não, as seções do módulo serão adicionadas à lista de seções existente.</td> 
     </tr>
   </tbody>
 </table>
@@ -430,7 +444,7 @@ Este módulo de ação cria um novo tipo de registro no espaço de trabalho sele
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho onde deseja criar um tipo de registro.</td> 
+      <td>Select o espaço de trabalho no qual você deseja criar um tipo de registro.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -454,7 +468,7 @@ Este módulo de ação cria um novo tipo de registro no espaço de trabalho sele
       <td role="rowheader">
         <p>Cor</p>
       </td>
-      <td>Selecione a cor que deseja usar para representar o novo tipo de registro</td> 
+      <td>Select a cor que você deseja usar para representar o novo tipo de registro</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -502,7 +516,7 @@ Este módulo recupera uma lista de tipos de registros em uma conta do Adobe Work
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione um espaço de trabalho. O módulo retornará os tipos de registro global que estão disponíveis para adicionar a este espaço de trabalho.</td> 
+      <td>Select um espaço de trabalho. O módulo retornará os tipos de registro global que estão disponíveis para adicionar a este espaço de trabalho.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -550,7 +564,7 @@ Este módulo recupera uma lista de tipos de registros disponíveis em um determi
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho para o qual deseja recuperar tipos de registro.</td> 
+      <td>O Select é o espaço de trabalho para o qual você deseja recuperar tipos de registro.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -598,13 +612,13 @@ Este módulo atualiza um tipo de registro.
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho no qual deseja atualizar um tipo de registro.</td> 
+      <td>Select o espaço de trabalho no qual você deseja atualizar um tipo de registro.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Record type]</p>
       </td>
-      <td>Selecione o espaço de trabalho no qual deseja atualizar um tipo de registro.</td> 
+      <td>Select o espaço de trabalho no qual você deseja atualizar um tipo de registro.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -634,7 +648,7 @@ Este módulo atualiza um tipo de registro.
       <td role="rowheader">
         <p>Cor</p>
       </td>
-      <td>Selecione a cor que deseja usar para representar o novo tipo de registro</td> 
+      <td>Select a cor que você deseja usar para representar o novo tipo de registro</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -646,7 +660,7 @@ Este módulo atualiza um tipo de registro.
       <td role="rowheader">
         <p>Vinculável a Workspace IDs &gt; Substituir</p>
       </td>
-      <td>Selecione se os espaços de trabalho existentes devem ser substituídos pelos do módulo. Se não, os espaços de trabalho do módulo serão adicionados à lista existente de espaços de trabalho.</td> 
+      <td>Select se os espaços de trabalho existentes devem ser substituídos pelos do módulo. Se não, os espaços de trabalho do módulo serão adicionados à lista existente de espaços de trabalho.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -658,7 +672,7 @@ Este módulo atualiza um tipo de registro.
       <td role="rowheader">
         <p>Autorizado a criar tipo de registro dinâmico &gt; Substituir</p>
       </td>
-      <td>Selecione se os assuntos existentes devem ser substituídos pelos assuntos do módulo. Se não, os assuntos do módulo serão adicionados à lista de assuntos existente.</td> 
+      <td>Select se os assuntos existentes devem ser substituídos pelos do módulo. Se não, os assuntos do módulo serão adicionados à lista de assuntos existente.</td> 
     </tr>
   </tbody>
 </table>
@@ -694,7 +708,7 @@ Essa ação cria um único registro no Workfront Planning. Essa versão do módu
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho no qual deseja criar um registro.</td> 
+      <td>Select o espaço de trabalho no qual você deseja criar um registro.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -704,9 +718,9 @@ Essa ação cria um único registro no Workfront Planning. Essa versão do módu
     </tr>
     <tr>
       <td role="rowheader">
-        <p>Selecionar campos a serem mapeados</p>
+        <p>Campos do Select para mapear</p>
       </td>
-      <td>Selecione os campos para os quais deseja fornecer valores ao criar o módulo.</td> 
+      <td>Select os campos que você deseja fornecer valores ao criar o módulo.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -735,7 +749,7 @@ Recomendamos usar o novo módulo Criar um registro, que permite selecionar os ca
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho no qual deseja criar um registro.</td> 
+      <td>Select o espaço de trabalho no qual você deseja criar um registro.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -810,13 +824,13 @@ Este módulo recupera uma lista de todos os registros do tipo de registro fornec
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho que contém os registros que você deseja recuperar.</td> 
+      <td>O Select exibe o espaço de trabalho que contém os registros que você deseja recuperar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Record type]</p>
       </td>
-      <td>Selecione o tipo de registro que deseja retornar.</td> 
+      <td>Select o tipo de registro que você deseja retornar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -843,25 +857,25 @@ Este módulo reorganiza um ou mais registros em um tipo de registro especificand
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho que contém os registros que você deseja mover.</td> 
+      <td>Select o espaço de trabalho que contém os registros que você deseja mover.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Record type]</p>
       </td>
-      <td>Selecione o tipo de registro que deseja mover.</td> 
+      <td>Select o tipo de registro que você deseja mover.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho que contém os registros que você deseja mover.</td> 
+      <td>Select o espaço de trabalho que contém os registros que você deseja mover.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho que contém os registros que você deseja mover.</td> 
+      <td>Select o espaço de trabalho que contém os registros que você deseja mover.</td> 
     </tr>
   </tbody>
 </table>
@@ -882,19 +896,19 @@ Retornar registros com base nos critérios especificados.Essa versão do módulo
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho que contém os registros que você deseja recuperar.</td> 
+      <td>O Select exibe o espaço de trabalho que contém os registros que você deseja recuperar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Record type]</p>
       </td>
-      <td>Selecione o tipo de registro que contém os registros que você deseja recuperar.</td> 
+      <td>Select o tipo de registro que contém os registros que você deseja recuperar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
-        <p>Selecionar campos a serem mapeados</p>
+        <p>Campos do Select para mapear</p>
       </td>
-      <td>Selecione os campos para os quais deseja atualizar valores.</td> 
+      <td>Select os campos para os quais deseja atualizar valores.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -923,13 +937,13 @@ Recomendamos usar o novo módulo Atualizar um registro, que permite selecionar o
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho que contém os registros que você deseja recuperar.</td> 
+      <td>O Select exibe o espaço de trabalho que contém os registros que você deseja recuperar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Record type]</p>
       </td>
-      <td>Selecione o tipo de registro que contém os registros que você deseja recuperar.</td> 
+      <td>Select o tipo de registro que contém os registros que você deseja recuperar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -957,13 +971,13 @@ Este módulo atualiza o registro especificado. Essa versão do módulo permite s
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho que contém o registro que você deseja atualizar.</td> 
+      <td>Select o espaço de trabalho que contém o registro que você deseja atualizar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL ID de tipo de registro]</p>
       </td>
-      <td>Selecione o tipo de registro que deseja atualizar.</td> 
+      <td>O Select exibe o tipo de registro que você deseja atualizar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -973,9 +987,9 @@ Este módulo atualiza o registro especificado. Essa versão do módulo permite s
     </tr>
     <tr>
       <td role="rowheader">
-        <p>Selecionar campos a serem mapeados</p>
+        <p>Campos do Select para mapear</p>
       </td>
-      <td>Selecione os campos para os quais deseja atualizar valores.</td> 
+      <td>Select os campos para os quais deseja atualizar valores.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1006,13 +1020,13 @@ Recomendamos usar o novo módulo Atualizar um registro, que permite selecionar o
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho que contém o registro que você deseja atualizar.</td> 
+      <td>Select o espaço de trabalho que contém o registro que você deseja atualizar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL ID de tipo de registro]</p>
       </td>
-      <td>Selecione o tipo de registro que deseja atualizar.</td> 
+      <td>O Select exibe o tipo de registro que você deseja atualizar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1053,13 +1067,13 @@ Esse módulo de ação cria um novo campo no tipo de registro especificado.
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho onde deseja criar um campo.</td> 
+      <td>Select o espaço de trabalho no qual você deseja criar um campo.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Record type]</p>
       </td>
-      <td>Selecione o tipo de registro para o qual deseja criar um campo.</td> 
+      <td>Select o tipo de registro para o qual você deseja criar um campo.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1077,7 +1091,7 @@ Esse módulo de ação cria um novo campo no tipo de registro especificado.
       <td role="rowheader">
         <p>Tipo de campo</p>
       </td>
-      <td>Selecione o tipo de dados do campo.</td> 
+      <td>Select o tipo de dados do campo.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1146,13 +1160,13 @@ Este módulo recupera uma lista de campos para um tipo de registro específico.
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho que contém os campos que deseja retornar.</td> 
+      <td>O Select exibe o espaço de trabalho que contém os campos que você deseja retornar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Record type]</p>
       </td>
-      <td>Selecione o tipo de registro para o qual você deseja retornar campos.</td> 
+      <td>Select o tipo de registro para o qual você deseja retornar campos.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1179,13 +1193,13 @@ Este módulo atualiza parcialmente um campo por sua ID.
       <td role="rowheader">
         <p>[!UICONTROL Tipo de recurso]</p>
       </td>
-      <td>Selecione o tipo de recurso que contém o campo que você deseja atualizar.</td> 
+      <td>O Select exibe o tipo de recurso que contém o campo que você deseja atualizar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL ID de Campo]</p>
       </td>
-      <td>Selecione o campo que deseja atualizar.</td> 
+      <td>Select o campo que você deseja atualizar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1233,13 +1247,13 @@ Esse módulo de ação cria uma nova exibição para o tipo de registro selecion
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho no qual deseja criar uma view.</td> 
+      <td>Select o espaço de trabalho no qual você deseja criar uma visualização.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Record type]</p>
       </td>
-      <td>Selecione o tipo de registro para o qual deseja criar uma exibição.</td> 
+      <td>Select o tipo de registro para o qual você deseja criar uma exibição.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1251,7 +1265,7 @@ Esse módulo de ação cria uma nova exibição para o tipo de registro selecion
       <td role="rowheader">
         <p>Tipo de visualização</p>
       </td>
-      <td>Selecione se a nova exibição é uma exibição de tabela, linha do tempo ou calendário.</td> 
+      <td>Select se a nova exibição é uma exibição de tabela, linha do tempo ou calendário.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1326,13 +1340,13 @@ Esse módulo recupera uma lista de exibições para o tipo de registro específi
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho que contém as views que você deseja recuperar.</td> 
+      <td>Select o espaço de trabalho que contém as views que você deseja recuperar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Record type]</p>
       </td>
-      <td>Selecione o tipo de registro que contém as exibições que você deseja recuperar.</td> 
+      <td>O Select exibe o tipo de registro que contém as exibições que você deseja recuperar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1359,19 +1373,19 @@ Este módulo de ação atualiza a exibição especificada.
       <td role="rowheader">
         <p>[!UICONTROL Espaço de trabalho]</p>
       </td>
-      <td>Selecione o espaço de trabalho no qual deseja atualizar uma view.</td> 
+      <td>Select o espaço de trabalho no qual você deseja atualizar uma exibição.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Record type]</p>
       </td>
-      <td>Selecione o tipo de registro para o qual você deseja atualizar uma exibição.</td> 
+      <td>Select o tipo de registro para o qual você deseja atualizar uma exibição.</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>ID da Visualização</p>
       </td>
-      <td>Selecione a view que deseja atualizar.</td> 
+      <td>Select a exibição que você deseja atualizar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1441,7 +1455,7 @@ Este módulo lista todos os usuários, grupos e equipes que têm uma relação d
       <td role="rowheader">
         <p>[!UICONTROL Tipo de recurso]</p>
       </td>
-      <td>Selecione o tipo de recurso para o qual deseja recuperar informações.</td> 
+      <td>O Select indica o tipo de recurso para o qual você deseja recuperar informações.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1468,7 +1482,7 @@ Este módulo retorna a visualização, edição, exclusão e adição de permiss
       <td role="rowheader">
         <p>[!UICONTROL Tipo de recurso]</p>
       </td>
-      <td>Selecione o tipo de recurso para o qual deseja recuperar permissões.</td> 
+      <td>O Select exibe o tipo de recurso para o qual você deseja recuperar permissões.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1495,7 +1509,7 @@ Este módulo retorna todas as solicitações de acesso pendentes para o recurso 
       <td role="rowheader">
         <p>[!UICONTROL Tipo de recurso]</p>
       </td>
-      <td>Selecione o tipo de recurso para o qual deseja recuperar informações.</td> 
+      <td>O Select indica o tipo de recurso para o qual você deseja recuperar informações.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1522,7 +1536,7 @@ Este módulo cria ou atualiza uma solicitação de acesso para o usuário atual 
       <td role="rowheader">
         <p>[!UICONTROL Tipo de recurso]</p>
       </td>
-      <td>Selecione o tipo de recurso para o qual deseja criar ou atualizar uma solicitação de acesso.</td> 
+      <td>O Select indica o tipo de recurso para o qual você deseja criar ou atualizar uma solicitação de acesso.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1631,7 +1645,7 @@ Este módulo de acionamento inicia um cenário quando um registro, tipo de regis
   <tbody>
     <tr>
       <td role="rowheader">[!UICONTROL Webhook]</td>
-      <td>Selecione o webhook que deseja usar ou clique em Adicionar para criar um novo.</td>
+      <td>Select o webhook que deseja usar ou clique em Adicionar para criar um novo.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Connection]</td>
@@ -1639,15 +1653,15 @@ Este módulo de acionamento inicia um cenário quando um registro, tipo de regis
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Object type]</td>
-      <td>Selecione se deseja observar registros, tipos de registro ou espaços de trabalho.</td>
+      <td>Select se você deseja observar registros, tipos de registro ou espaços de trabalho.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Objetos a serem observados]</td>
-      <td>Selecione se deseja observar novos registros, registros atualizados, registros novos e atualizados ou registros excluídos.</td>
+      <td>Select se você deseja observar novos registros, registros atualizados, registros novos e atualizados ou registros excluídos.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Tipo de configuração]</td>
-      <td>Selecione se deseja configuração simples ou avançada. <p>Para obter mais informações sobre configuração avançada, consulte <a href="#example-of-advanced-logic-in-the-watch-events-module" class="MCXref xref" >Exemplo de lógica avançada no módulo Eventos observados</a> neste artigo.</td>
+      <td>Select se você deseja configuração simples ou avançada. <p>Para obter mais informações sobre configuração avançada, consulte <a href="#example-of-advanced-logic-in-the-watch-events-module" class="MCXref xref" >Exemplo de lógica avançada no módulo Eventos observados</a> neste artigo.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL State]</td>
@@ -1667,7 +1681,7 @@ Este módulo de acionamento inicia um cenário quando um registro, tipo de regis
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Objetos a serem observados]</td>
-      <td>Selecione se você deseja observar novos. registros atualizados, novos e atualizados ou excluídos.</td>
+      <td>Select se você deseja assistir novos. registros atualizados, novos e atualizados ou excluídos.</td>
     </tr>
     <tr>
       <td role="rowheader">
@@ -1740,7 +1754,7 @@ Este módulo de acionamento inicia um cenário quando um registro, tipo de regis
   <tbody>
     <tr>
       <td role="rowheader">[!UICONTROL Webhook]</td>
-      <td>Selecione o webhook que deseja usar ou clique em Adicionar para criar um novo.</td>
+      <td>Select o webhook que deseja usar ou clique em Adicionar para criar um novo.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Connection]</td>
@@ -1748,7 +1762,7 @@ Este módulo de acionamento inicia um cenário quando um registro, tipo de regis
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Object type]</td>
-      <td>Selecione se deseja observar registros, tipos de registro ou espaços de trabalho.</td>
+      <td>Select se você deseja observar registros, tipos de registro ou espaços de trabalho.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL State]</td>
@@ -1768,7 +1782,7 @@ Este módulo de acionamento inicia um cenário quando um registro, tipo de regis
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Objetos a serem observados]</td>
-      <td>Selecione se você deseja observar novos. registros atualizados, novos e atualizados ou excluídos.</td>
+      <td>Select se você deseja assistir novos. registros atualizados, novos e atualizados ou excluídos.</td>
     </tr>
     <tr>
       <td role="rowheader">
@@ -1885,7 +1899,7 @@ Este módulo de ação recupera uma lista de registros com base nos critérios q
       <td role="rowheader">
         <p>[!UICONTROL Record type]</p>
       </td>
-      <td>Selecione o tipo de registro que deseja pesquisar.</td> 
+      <td>Select o tipo de registro que você deseja pesquisar.</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1897,7 +1911,7 @@ Este módulo de ação recupera uma lista de registros com base nos critérios q
       <td role="rowheader">
         <p>[!UICONTROL Condição para filtros]</p>
       </td>
-      <td>Selecione a condição para seus filtros:<ul><li><b>E</b><p>O módulo retorna registros que correspondem a <b>todos</b> dos valores de campo selecionados.</p></li><li><b>OR</b><p>O módulo retorna registros que correspondem a <b>qualquer</b> dos valores de campo selecionados.</p></li></ul></td> 
+      <td>Select a condição para seus filtros:<ul><li><b>E</b><p>O módulo retorna registros que correspondem a <b>todos</b> dos valores de campo selecionados.</p></li><li><b>OR</b><p>O módulo retorna registros que correspondem a <b>qualquer</b> dos valores de campo selecionados.</p></li></ul></td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1994,11 +2008,11 @@ Este módulo de ação recupera todos os registros do tipo especificado.
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Espaço de trabalho]</td>
-      <td>Selecione ou mapeie o espaço de trabalho que contém os registros que deseja recuperar.</td>
+      <td>Select ou mapeie o espaço de trabalho que contém os registros que deseja recuperar.</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Record type]</td>
-      <td>Selecione o tipo de registro que deseja recuperar.</td>
+      <td>O Select exibe o tipo de registro que você deseja recuperar.</td>
     </tr>
     <!--
     <tr>
@@ -2025,7 +2039,7 @@ Este módulo de ação recupera uma lista de tipos de registros em uma conta [!D
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Espaço de trabalho]</td>
-      <td>Selecione ou mapeie o espaço de trabalho que contém os tipos de registro que deseja recuperar.</td>
+      <td>Select ou mapeie o espaço de trabalho que contém os tipos de registro que você deseja recuperar.</td>
     </tr>
   </tbody>
 </table>
