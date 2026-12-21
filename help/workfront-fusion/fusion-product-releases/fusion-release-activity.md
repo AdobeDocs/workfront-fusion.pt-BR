@@ -23,9 +23,9 @@ feature_v2:
 subfeature_v2:
   - id: a29813d3-f0cc-4b60-9396-13b558370803
     internal-label: Product announcements
-source-git-commit: 3e8e8c5cc9f8459cabcd997245b5f2162baf8b98
+source-git-commit: 3314dd704a914d0e9beda98316997b1563dc1639
 workflow-type: tm+mt
-source-wordcount: '1721'
+source-wordcount: '1730'
 ht-degree: 79%
 ---
 # Visão geral da atividade de lançamento do Adobe Workfront Fusion
@@ -36,6 +36,7 @@ O Adobe Workfront Fusion conecta perfeitamente aplicativos e serviços da Web pa
 
 ### Dezembro de 2026
 
+* [Atividade de lançamento do Workfront Fusion: semana de 21 de dezembro de 2026](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-21.md)
 * [Atividade de lançamento do Workfront Fusion: semana de 14 de dezembro de 2026](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-14.md)
 * [Atividade de lançamento do Workfront Fusion: semana de 7 de dezembro de 2026](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-7.md)
 
