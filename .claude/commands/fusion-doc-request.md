@@ -1,9 +1,9 @@
 ---
 name: fusion-doc-request
 description: Lidar com uma solicitação de documentação do Fusion do #fusion-documentation Slack template - update the relevant Fusion docs article(s) in this repo, then create a matching task in the Product Documentation Workfront project with the feature description and a formatted release note filled in on the custom form. Use when the user shares a Slack documentation-request thread/message for a Fusion feature, or says something like "please update and create a task" for one.
-source-git-commit: e1f947788b59c7bc668bb5f751b8726ed2fd3177
+source-git-commit: fbb9fcd2a18859005b6fa6740f28da95647e2dc8
 workflow-type: tm+mt
-source-wordcount: '1927'
+source-wordcount: '1992'
 ht-degree: 0%
 ---
 
@@ -61,6 +61,7 @@ Encontre os artigos relevantes existentes neste repositório (grep para nomes de
     Verifique explicitamente e confirme se a nova entrada está na mesma lista, no mesmo nível de aninhamento, já que seus artigos semelhantes mais próximos em cada arquivo - não suponha que adicioná-la a uma cubra a outra.
 * Deixe as alterações do documento não confirmadas na ramificação. Nunca execute `git commit` ou `git add`, mesmo que seja solicitado ao meio da tarefa que &quot;termine&quot; - o usuário confirma depois de revisar as alterações.
 * Os artigos existentes neste repositório usam terminações de linha CRLF. Ao editar um, preserve o CRLF. A ferramenta `Edit` pode falhar ao corresponder texto multilinha em arquivos CRLF. Portanto, faça a alteração com um script (por exemplo, Python, bytes de leitura e gravação e conversão de `\n` em `\r\n`) e confirme depois com `git diff --ignore-cr-at-eol --stat` que somente as linhas desejadas foram alteradas.
+* Escreva cada linha de tabela e descrição de campo para que ela fique independente. Os leitores podem não ler o restante do artigo, portanto, não use referências como &quot;essa credencial&quot;, &quot;a acima&quot; ou &quot;conforme descrito anteriormente&quot;. Repita o item, por exemplo &quot;a credencial Adobe Developer Console Server-to-Server&quot;, ou aponte para ele com um link, por exemplo &quot;Conforme descrito em [Nome da seção] (link)&quot;.
 * Se o usuário compartilhar uma captura de tela da interface do usuário, como uma caixa de diálogo de conexão, use-a para confirmar rótulos e campos exatos e para resolver sinalizadores `BECKY CHECK ME` abertos. É material de referência apenas e não entra no artigo.
 
 ## Etapa 4: criar a tarefa do Workfront
