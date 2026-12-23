@@ -11,14 +11,18 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 1ad20e8fdb8f3c368426f57edb5bce7562e2ae8f
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '1977'
+source-wordcount: '2127'
 ht-degree: 2%
 ---
 # Exibir o painel de Insights de uma organização
 
 O Painel do Fusion Insights permite ver rapidamente quais cenários estão sendo mais executados, onde os atrasos estão ocorrendo e com que eficiência seus pools de trabalhadores estão operando. Isso proporciona visibilidade em tempo real dos volumes de execução, profundidade da fila, utilização do pool e desempenho em nível de cenário.
+
+Insights é a página de aterrissagem padrão do Workfront Fusion. Ao abrir o Workfront Fusion, você obtém Insights. Você ainda pode alcançar todas as outras áreas na navegação à esquerda.
+
+<!-- BECKY CHECK ME: The request says Insights is the landing page for all Fusion users. The Access requirements table below says you must be a Workfront Fusion administrator for your organization. Confirm what access requirements should say now, and confirm that the widgets and the Performance widget access rules in this article are unchanged for users who are not administrators. -->
 
 ## Requisitos de acesso
 
@@ -150,7 +154,7 @@ Você pode abrir o Painel do Fusion Insights a partir da navegação à esquerda
 
 1. No Fusion, clique em **Insights** na navegação à esquerda.
 
-   O Painel é aberto.
+   O Painel é aberto. O Insights também é aberto automaticamente ao abrir o Workfront Fusion.
 
 1. Para visualizar dados de um momento específico, passe o mouse sobre um painel e ajuste o cursor para estar sobre o momento que deseja visualizar.
 
@@ -198,9 +202,21 @@ Você pode escolher quais widgets serão exibidos no painel Insights e em que or
 
    Um espaço reservado tracejado e uma barra suspensa mostram onde o cartão será direcionado.
 
-Suas escolhas são salvas por navegador. Os widgets adicionados em versões posteriores aparecem automaticamente no painel.
+Os widgets adicionados em versões posteriores aparecem automaticamente no painel.
 
 Se você remover todos os widgets, a página exibirá a mensagem &quot;Nenhum widget nesta página&quot;.
+
+### Alterar o plano de fundo
+
+A parte superior do painel Insights, que mostra &quot;Bem-vindo ao Adobe Workfront Fusion&quot; seguido do seu nome, pode usar um dos oito planos de fundo de gradiente.
+
+1. Na navegação à esquerda, clique em **Insights** ![Ícone de Insights](assets/insights-icon.png).
+1. Clique em **[!UICONTROL Personalizar]** no canto superior direito da tela.
+1. Na seção **[!UICONTROL Plano de Fundo]**, selecione o bloco do plano de fundo desejado.
+
+   O histórico muda imediatamente.
+
+Seu plano de fundo é salvo no perfil, para que ele o siga pelas sessões e dispositivos. Cada usuário define seu próprio plano de fundo, e sua escolha não altera o plano de fundo que outros usuários veem.
 
 ## Atualizar o painel de Insights
 
@@ -213,9 +229,9 @@ Para recarregar os dados de cada widget, clique no ícone **[!UICONTROL Atualiza
 
 ## Faça o tour do Insights
 
-Na primeira vez que você abrir o painel Insights, uma caixa de diálogo de boas-vindas oferecerá a opção de iniciar um tour ou ignorá-lo.
+Na primeira vez que você abrir o painel Insights, uma caixa de diálogo de boas-vindas oferecerá a opção de iniciar um tour ou ignorá-lo. Como o Insights agora é a primeira página que é aberta no Workfront Fusion, essa geralmente é a primeira página que você vê.
 
-O tour destaca cada widget, em sua ordem salva, bem como o botão e painel **[!UICONTROL Personalizar]**, o botão **[!UICONTROL Atualizar]** e o botão **[!UICONTROL Repetir tour]** na barra de título.
+O tour destaca cada widget, em sua ordem salva, bem como o botão e o painel **[!UICONTROL Personalizar]**, incluindo os blocos de plano de fundo, o botão **[!UICONTROL Atualizar]** e o botão **[!UICONTROL Reproduzir tour]** na barra de título.
 
 Para reiniciar o tour a qualquer momento, clique no ícone de informações do tour ![ícone de informações](assets/insights-tour-information.png) na barra de título.
 

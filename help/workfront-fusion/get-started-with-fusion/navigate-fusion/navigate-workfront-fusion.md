@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '895'
-ht-degree: 82%
+source-wordcount: '914'
+ht-degree: 79%
 ---
 # Navegar no Adobe Workfront Fusion
 
@@ -24,8 +24,8 @@ Este artigo apresenta essas áreas e fornece links para mais informações sobre
 
 | Área | Descrição | Para obter mais informações, consulte |
 | --- | --- | --- |
-| Visão geral da organização <br> ![Ícone Organização](assets/org-icon.png) | Aqui, você pode ver informações sobre sua organização do Fusion. Você pode exibir o número de operações executadas por cenários nesta organização, bem como uma lista de cenários ativos. Você também pode exibir listas de equipes, usuários e ambientes dessa organização.<br>A organização selecionada no momento é exibida acima desse ícone. | [Organizações e equipes](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
-| Insights <br> ![Ícone do Insights](assets/insights-icon.png) | Aqui, você pode ver um painel de métricas de execução para sua organização, como quais cenários estão sendo mais executados, onde estão ocorrendo atrasos e com que eficiência seus pools de trabalhadores estão operando. | [Exibir o painel de Insights de uma organização](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/view-insights-dashboard.md) |
+| Insights <br> ![Ícone do Insights](assets/insights-icon.png) | Insights é a página que é aberta ao abrir o Workfront Fusion. Aqui, você pode ver um painel de métricas de execução para sua organização, como quais cenários estão sendo mais executados, onde estão ocorrendo atrasos e com que eficiência seus pools de trabalhadores estão operando. | [Exibir o painel de Insights de uma organização](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/view-insights-dashboard.md) |
+| Visão geral da organização <br> ![Ícone Organização](assets/org-icon.png) | Aqui, você pode ver informações sobre sua organização do Fusion. Você pode exibir o número de operações executadas por cenários nesta organização, bem como uma lista de cenários ativos. Você também pode exibir listas de equipes, usuários e ambientes dessa organização.<br>A organização selecionada no momento é exibida na parte superior da navegação à esquerda, acima do ícone Insights. | [Organizações e equipes](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
 | Visão geral da equipe <br> ![Ícone Equipe](assets/team-icon.png) | Aqui, você pode ver informações sobre as equipes do Fusion, como o número de operações executadas por cenários nessa equipe e uma lista de cenários ativos. Você também pode exibir e gerenciar os usuários nesta equipe. Ao visualizar uma equipe, você pode selecionar uma equipe diferente em uma lista suspensa na parte superior desta página.<br>A equipe selecionada no momento aparece acima desse ícone.<br>Talvez seja necessário criar uma equipe para que você possa ver a visão geral da equipe ou qualquer uma das seções de equipe listadas neste artigo. | [Organizações e equipes](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
 | Cenários  <br> ![Ícone Cenários](assets/scenarios-icon.png) | Um cenário no Fusion representa um fluxo de trabalho automatizado. Por exemplo, um cenário pode monitorar as solicitações recebidas do Workfront e convertê-las em projetos, enquanto outro pode gerar imagens, fazer seu upload para um provedor de documentos e adicionar tarefas de aprovação ao Workfront. Grande parte do seu trabalho no Fusion é configurar e gerenciar cenários. Na área Cenários, você pode exibir e organizar uma lista de cenários da equipe, selecionar cenários individuais para exibir ou modificar ou começar a criar um novo cenário. | [Visão geral do cenário](/help/workfront-fusion/get-started-with-fusion/understand-fusion/scenario-overview.md) |
 | Modelos  <br> ![Ícone Modelos](assets/templates-icon.png) | Os modelos são cenários pré-criados que você pode configurar para seus próprios casos de uso. Aqui, você pode ver cenários públicos fornecidos pelo Workfront Fusion, bem como modelos criados por sua equipe. | [Criar e gerenciar modelos: índice do artigo](/help/workfront-fusion/create-and-manage-templates/create-manage-templates-toc.md) |
